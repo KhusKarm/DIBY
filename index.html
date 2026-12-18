@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIBY (Do It By Yourself) — Step-Wise Video Knowledge Maps</title>
+  <meta name="theme-color" content="#2563eb" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="hud-top">
+    <div class="hud-left" id="brandHomeBtn" role="button" tabindex="0" title="Back to DIBY Home">
+      <div class="logo-mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+          <circle cx="5.5" cy="12" r="2.6" fill="currentColor" />
+          <circle cx="18.5" cy="6.5" r="2.6" fill="currentColor" />
+          <circle cx="18.5" cy="17.5" r="2.6" fill="currentColor" />
+          <path d="M8 11L16 7.4M8 13L16 16.6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+        </svg>
+      </div>
+      <div>
+        <div class="logo-title">DIBY</div>
+        <div class="logo-sub">Do It By Yourself</div>
+      </div>
+    </div>
+
+    <!-- Pre-built Video Library (shown in Flowchart View) -->
+    <nav class="library-tabs hidden" id="libraryTabs" aria-label="Pre-built video flowcharts"></nav>
+
+    <div class="hud-right">
+      <button class="hud-btn hidden" id="backHomeBtn" type="button">← Home</button>
+
+      <!-- Theme Switcher: Crisp Light / Matte Dark / Dull View -->
+      <div class="theme-switcher" role="group" aria-label="Theme mode">
+        <button class="theme-btn active" data-theme="light">Light</button>
+        <button class="theme-btn" data-theme="dark">Dark</button>
+        <button class="theme-btn" data-theme="dull">Dull View</button>
+      </div>
+
+      <button class="hud-btn hidden" id="shareStepBtn" title="Copy direct link to current step">
+        Share Step
+      </button>
+      <button class="hud-btn hud-btn-primary hidden" id="exportBtn">
+        🚀 Implement
+      </button>
+    </div>
+  </header>
+
+  <!-- ========================================================= -->
+  <!-- VIEW 1: DIBY HOME PAGE & ANSWER-FIRST SEARCH              -->
+  <!-- ========================================================= -->
+  <div class="home-view" id="homeView">
+    <section class="home-hero">
+      <span class="hero-kicker" id="heroKicker">Step-Wise Knowledge Flowcharts</span>
+      <h1>Learn Any Long Video in Minutes — Step by Step</h1>
+      <p class="hero-sub">
+        Search any question, topic, or creator below. Jump straight to the exact step, timestamped video clip, and edited transcript.
+      </p>
+
+      <!-- Answer-First Search Bar -->
+      <div class="home-search-wrap">
+        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input
+          type="text"
+          id="homeSearchInput"
+          placeholder="Ask anything: e.g. 'should we drink coffee in morning', 'sleep cycle', 'huberman', 'tedx'..."
+          autocomplete="off"
+        />
+        <button class="search-clear hidden" id="clearSearchBtn" type="button" aria-label="Clear search">✕</button>
+      </div>
+
+      <!-- Quick Prompt Chips -->
+      <div class="quick-chips" id="quickChips">
+        <button class="q-chip" data-query="should we drink coffee in morning">☕ Coffee in morning?</button>
+        <button class="q-chip" data-query="how to stop procrastinating">🐒 Stop procrastinating</button>
+        <button class="q-chip" data-query="how to learn in 20 hours">🎸 Learn in 20 hours</button>
+        <button class="q-chip" data-query="why dollar is global">💵 Why Dollar is global</button>
+      </div>
+    </section>
+
+    <!-- Live Search Results (Direct Step Answers + Matching Videos) -->
+    <section class="home-section hidden" id="searchResultsSection">
+      <div class="section-head">
+        <h2 id="searchResultsTitle">Search Results</h2>
+        <button class="hud-btn" id="resetSearchBtn" type="button">Clear Search</button>
+      </div>
+
+      <div id="stepAnswersBlock" class="results-block">
+        <h3 class="results-subhead">🎯 Direct Step Answers (Click to Jump to Exact Timestamp)</h3>
+        <div class="step-results-grid" id="stepResultsGrid"></div>
+      </div>
+
+      <div id="flowMatchesBlock" class="results-block">
+        <h3 class="results-subhead">🗺️ Matching Video Flowcharts</h3>
+        <div class="catalog-grid" id="flowResultsGrid"></div>
+      </div>
+
+      <div id="noResultsBox" class="no-results hidden">
+        <p>No exact matches found. Try searching <strong>sleep</strong>, <strong>coffee</strong>, <strong>focus</strong>, <strong>huberman</strong>, <strong>tedx</strong>, or <strong>dollar</strong>.</p>
+        <button class="hud-btn" id="emptyRequestBtn" type="button" style="margin-top: 10px;">+ Request This Video</button>
+      </div>
+    </section>
+
+    <!-- Curated Library Grid -->
+    <section class="home-section" id="catalogSection">
+      <div class="section-head">
+        <h2>Explore Knowledge Library</h2>
+        <div class="library-controls">
+          <div class="filter-pills" id="homeFilterPills">
+            <button class="f-pill active" data-filter="all">All</button>
+            <button class="f-pill" data-filter="Health & Sleep">Health &amp; Sleep</button>
+            <button class="f-pill" data-filter="Focus & Skills">Focus &amp; Skills</button>
+            <button class="f-pill" data-filter="Business & Wealth">Business &amp; Wealth</button>
+            <button class="f-pill" data-filter="Geopolitics & Society">Geopolitics</button>
+          </div>
+          <div class="select-group">
+            <select id="creatorFilterSelect" class="clean-select" aria-label="Filter by creator">
+              <option value="all">All Creators</option>
+              <option value="Huberman">Dr. Andrew Huberman</option>
+              <option value="Raj Shamani">Raj Shamani</option>
+              <option value="Nitish Rajput">Nitish Rajput</option>
+              <option value="TED">TED / TEDx</option>
+            </select>
+            <select id="sortSelect" class="clean-select" aria-label="Sort flowcharts">
+              <option value="default">Featured</option>
+              <option value="short">Shortest First</option>
+              <option value="long">Longest First</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="catalog-grid" id="catalogGrid"></div>
+    </section>
+
+    <!-- Linked Footer -->
+    <footer class="diby-footer" id="dibyFooter">
+      <div class="footer-inner">
+        <div class="footer-col">
+          <div class="logo-title">DIBY (Do It By Yourself)</div>
+          <p class="footer-desc">
+            Pre-built, transcript-grounded horizontal flowcharts from top podcasts, TEDx talks, and deep-dive explainers.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Popular Topics</h4>
+          <a href="#search" data-search="sleep cycle">Sleep Cycle &amp; Circadian Rhythm</a>
+          <a href="#search" data-search="coffee morning">Morning Coffee &amp; Adenosine</a>
+          <a href="#search" data-search="20 hours">First 20 Hours Skill Learning</a>
+          <a href="#search" data-search="focus memory">10X Focus &amp; Memory</a>
+          <a href="#search" data-search="dollar">Petrodollar &amp; Global Currency</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Creators</h4>
+          <a href="#search" data-search="Huberman">Dr. Andrew Huberman</a>
+          <a href="#search" data-search="Raj Shamani">Raj Shamani (Figuring Out)</a>
+          <a href="#search" data-search="Nitish Rajput">Nitish Rajput</a>
+          <a href="#search" data-search="Josh Kaufman">Josh Kaufman (TEDx)</a>
+          <a href="#search" data-search="Sahar Yousef">Dr. Sahar Yousef</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore &amp; Community</h4>
+          <a href="#search" data-search="Naxalism">Naxalism in India</a>
+          <a href="#search" data-search="Hamas">Hamas-Israel Conflict</a>
+          <a href="#search" data-search="Reservation">Reality of Reservation</a>
+          <a href="#search" data-search="Iran">Why Is Iran at War?</a>
+          <a href="#request" id="footerRequestLink">+ Request a Video ↗</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>DIBY • Pre-built Knowledge Maps • Auto-indexed from content/flows/</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ========================================================= -->
+  <!-- VIEW 2: HORIZONTAL SPOTLIGHT FLOWCHART                    -->
+  <!-- ========================================================= -->
+  <div class="flow-view hidden" id="flowView">
+    <div class="video-ribbon" id="videoRibbon">
+      <div class="ribbon-info">
+        <span class="ribbon-badge" id="ribbonBadge">TEDx</span>
+        <h1 id="ribbonTitle">The First 20 Hours — How to Learn Anything</h1>
+        <span class="ribbon-creator" id="ribbonCreator">Josh Kaufman • TEDxCSU</span>
+      </div>
+      <div class="ribbon-actions">
+        <span class="progress-text" id="revealProgress">Step 1 / 10</span>
+        <a class="ribbon-link" id="ribbonYtLink" href="#" target="_blank" rel="noopener noreferrer">
+          Watch Video ↗
+        </a>
+        <div class="zoom-controls">
+          <button class="z-btn" id="zoomOutBtn" title="Zoom Out">−</button>
+          <span class="z-val" id="zoomVal">100%</span>
+          <button class="z-btn" id="zoomInBtn" title="Zoom In">+</button>
+          <button class="z-btn" id="zoomFitBtn" title="Fit Entire Flowchart">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <main class="canvas-viewport" id="canvasViewport">
+      <div class="flow-world" id="flowWorld">
+        <svg class="edges-svg" id="edgesSvg"></svg>
+        <div class="columns-layer" id="columnsLayer"></div>
+        <div class="nodes-layer" id="nodesLayer"></div>
+      </div>
+
+      <div class="spotlight-bar" id="spotlightBar">
+        <button class="spot-btn" id="spotPrevBtn">← Prev</button>
+        <div class="spot-status">
+          <span class="spot-step" id="spotStepLabel">Step 1 of 10</span>
+          <strong class="spot-title" id="spotNodeTitle">The New Parent's Time Crisis</strong>
+        </div>
+        <button class="spot-btn spot-btn-primary" id="spotNextBtn">Next Step →</button>
+      </div>
+
+      <div class="canvas-hint">
+        Click an upper section title to highlight its column • Use <strong>← / →</strong> to step • Click any card for video &amp; transcript
+      </div>
+    </main>
+  </div>
+
+  <!-- Slide-Over Node Inspector -->
+  <div class="inspector-backdrop hidden" id="inspectorBackdrop"></div>
+  <aside class="inspector hidden" id="inspector" aria-label="Node Knowledge Inspector">
+    <div class="inspector-head">
+      <div class="insp-badges">
+        <span class="insp-cat" id="inspCategory">Core Premise</span>
+        <span class="insp-time" id="inspTime">⏱ 00:00</span>
+      </div>
+      <button class="close-btn" id="closeInspectorBtn" aria-label="Close inspector">✕</button>
+    </div>
+
+    <div class="inspector-scroll">
+      <h2 id="inspTitle">Node Title</h2>
+
+      <div class="media-tabs" role="tablist" aria-label="Watch or Read">
+        <button class="media-tab active" id="tabVideoBtn" type="button">📺 Watch</button>
+        <button class="media-tab" id="tabTranscriptBtn" type="button">📖 Read</button>
+      </div>
+
+      <div class="media-stage" id="mediaStage">
+        <div class="video-embed-wrap" id="videoPane">
+          <iframe
+            id="ytPlayer"
+            src=""
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <div class="transcript-pane hidden" id="transcriptPane">
+          <div class="transcript-meta">
+            <span id="transcriptRange">Segment: 00:00</span>
+            <span class="transcript-badge" id="transcriptBadge">Edited Transcript</span>
+          </div>
+          <div class="transcript-body" id="transcriptBody"></div>
+        </div>
+      </div>
+
+      <div class="insp-section hidden" id="inspDiagramWrap">
+        <div class="insp-label">Visual Concept Diagram</div>
+        <figure class="study-diagram-card">
+          <img id="inspDiagramImg" src="" alt="Concept diagram" loading="lazy" />
+          <figcaption id="inspDiagramCaption"></figcaption>
+        </figure>
+      </div>
+
+      <div class="insp-section">
+        <div class="insp-label">Detailed Explanation</div>
+        <p class="insp-detail" id="inspDetail"></p>
+      </div>
+
+      <div class="insp-section">
+        <div class="insp-label">Key Takeaways</div>
+        <ul class="insp-points" id="inspPoints"></ul>
+      </div>
+
+      <div class="insp-section">
+        <div class="insp-label">Learn More &amp; References</div>
+        <div class="ref-cards" id="inspRefs"></div>
+      </div>
+    </div>
+
+    <div class="inspector-foot">
+      <button class="hud-btn" id="prevNodeBtn">← Previous</button>
+      <button class="hud-btn" id="copyNodeNotionBtn">Copy for Notion</button>
+      <button class="hud-btn hud-btn-primary" id="nextNodeBtn">Next Step →</button>
+    </div>
+  </aside>
+
+  <!-- Implement Action Playbook Modal -->
+  <div class="modal-backdrop hidden" id="exportModalBackdrop">
+    <div class="modal-box implement-modal" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <div>
+          <h3 id="implementTitle">🚀 Implement: Action Playbook</h3>
+          <p id="implementSub">Turn this video into concrete action—check off steps or export directly to Notion &amp; Notes.</p>
+        </div>
+        <button class="close-btn" id="closeExportBtn">✕</button>
+      </div>
+
+      <div class="implement-body">
+        <div class="crux-box">
+          <div class="crux-label">💡 Core Crux</div>
+          <p id="implementCrux"></p>
+        </div>
+
+        <div class="impl-progress-row">
+          <span class="impl-progress-text" id="implProgressText">0 / 0 Implemented</span>
+          <div class="impl-bar-wrap">
+            <div class="impl-bar-fill" id="implBarFill" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div class="impl-tabs" role="tablist">
+          <button class="impl-tab active" id="implTabChecklist" type="button">✅ Action Checklist</button>
+          <button class="impl-tab hidden" id="implTabNotes" type="button">📚 Full Study Notes</button>
+          <button class="impl-tab" id="implTabMarkdown" type="button">⬛ Notion / Notes Preview</button>
+        </div>
+
+        <div class="impl-checklist" id="implChecklist"></div>
+        <div class="impl-full-notes hidden" id="implFullNotes"></div>
+        <pre class="export-code hidden" id="exportCode"></pre>
+      </div>
+
+      <div class="modal-foot">
+        <button class="hud-btn" id="downloadCsvBtn">📊 Notion Database (.csv)</button>
+        <button class="hud-btn" id="downloadExportBtn">⬇️ Download Notes (.md)</button>
+        <button class="hud-btn hud-btn-primary" id="copyExportBtn">📋 Copy for Notion</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Request a Video Modal -->
+  <div class="modal-backdrop hidden" id="requestModalBackdrop">
+    <div class="modal-box" role="dialog" aria-modal="true" style="max-width: 500px;">
+      <div class="modal-head">
+        <div>
+          <h3>Request a Video Flowchart</h3>
+          <p>Paste any YouTube lecture, podcast, or TED talk link to request a step-wise map.</p>
+        </div>
+        <button class="close-btn" id="closeRequestBtn">✕</button>
+      </div>
+      <form id="requestForm" class="implement-body">
+        <label class="insp-label" for="reqUrlInput">YouTube Video URL</label>
+        <input type="url" id="reqUrlInput" required placeholder="https://youtu.be/..." style="padding:10px 12px;border-radius:8px;border:1px solid var(--border);background:var(--surface-alt);color:var(--text);font:inherit;" />
+        <label class="insp-label" for="reqNoteInput" style="margin-top:6px;">What do you want to learn from it? (Optional)</label>
+        <input type="text" id="reqNoteInput" placeholder="e.g. Key frameworks & action steps" style="padding:10px 12px;border-radius:8px;border:1px solid var(--border);background:var(--surface-alt);color:var(--text);font:inherit;" />
+        <div class="modal-foot" style="padding: 12px 0 0; border-top: none;">
+          <button type="submit" class="hud-btn hud-btn-primary">Submit Request</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast hidden" id="toast">Copied!</div>
+
+  <script src="app.js"></script>
+</body>
+</html>

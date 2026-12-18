@@ -1,0 +1,3280 @@
+{
+  "flows": [
+    {
+      "id": "first-20-hours",
+      "title": "The First 20 Hours — How to Learn Anything",
+      "creator": "Josh Kaufman • TEDxCSU",
+      "badge": "TEDx",
+      "duration": "19:26",
+      "topicGroup": "Focus & Skills",
+      "nodeCount": 10,
+      "summary": "You don't need 10,000 hours to learn a new skill. You only need 20 hours of focused, deliberate practice—about 45 minutes a day for a month—to go from knowing nothing to being reasonably good.",
+      "file": "content/flows/first-20-hours.json",
+      "is_published": true
+    },
+    {
+      "id": "master-your-sleep",
+      "title": "Master Your Sleep & Be More Alert When Awake",
+      "creator": "Dr. Andrew Huberman • Huberman Lab Essentials",
+      "badge": "Huberman Lab",
+      "duration": "28:15",
+      "topicGroup": "Health & Sleep",
+      "nodeCount": 8,
+      "summary": "A complete neurobiological blueprint for optimizing sleep quality and daytime alertness—covering adenosine, circadian rhythms, cortisol/melatonin timing, morning & evening light protocols, temperature, and NSDR.",
+      "file": "content/flows/master-your-sleep.json",
+      "is_published": true
+    },
+    {
+      "id": "boring-business-masterclass",
+      "title": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "duration": "3:05:00",
+      "topicGroup": "Business & Wealth",
+      "nodeCount": 20,
+      "summary": "A complete 20-chapter masterclass with Asish Mohapatra (Founder of OfBusiness) on building a profitable ₹1,000+ Cr B2B empire without burning cash—covering MSME financing, supply chains, $300B industrial chemicals, investor pitching, hiring/firing, culture, and debt vs. equity.",
+      "file": "content/flows/boring-business-masterclass.json",
+      "is_published": true
+    },
+    {
+      "id": "huberman-mentally-dangerous",
+      "title": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "duration": "2:35:00",
+      "topicGroup": "Focus & Skills",
+      "nodeCount": 23,
+      "summary": "All 23 chapters of Dr. Andrew Huberman's deep-dive with Raj Shamani: morning cortisol & HRV breathwork, stopping overthinking, Yoga Nidra, supplements, the 3-stage career framework (Grind, Regulate, Master), choking under pressure, resilience games, grief, rock bottom, and becoming a producer.",
+      "file": "content/flows/huberman-mentally-dangerous.json",
+      "is_published": true
+    },
+    {
+      "id": "sahar-yousef-focus",
+      "title": "10X Your Focus & Memory (Neuroscientist's Guide)",
+      "creator": "Dr. Sahar Yousef (UC Berkeley) × Raj Shamani • FO559",
+      "badge": "FO559 • 2h+",
+      "duration": "2:02:00",
+      "topicGroup": "Focus & Skills",
+      "nodeCount": 15,
+      "summary": "All 15 chapters of UC Berkeley cognitive neuroscientist Dr. Sahar Yousef's masterclass on focus and memory: the 'Billionaire Brain', identity rewiring, If-Then plans, breaking addiction, science of breaks, digital hygiene, multitasking myths, shower thoughts, short-form vs long-form, and Brain Map 101 (CEN & DMN).",
+      "file": "content/flows/sahar-yousef-focus.json",
+      "is_published": true
+    },
+    {
+      "id": "naxalism-in-india",
+      "title": "Naxalism in India Explained",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "duration": "32:00",
+      "topicGroup": "Geopolitics & Society",
+      "nodeCount": 8,
+      "summary": "A comprehensive historical breakdown of India's longest-running internal security conflict—tracing Naxalism from the 1967 Naxalbari peasant uprising to Maoist ideology, tribal forest expansion, splinter leadership, and the Indian state's counter-insurgency response.",
+      "file": "content/flows/naxalism-in-india.json",
+      "is_published": true
+    },
+    {
+      "id": "why-dollar-global-currency",
+      "title": "Why Dollar Is A Global Currency?",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "duration": "31:00",
+      "topicGroup": "Geopolitics & Society",
+      "nodeCount": 7,
+      "summary": "How the US Dollar became the world's reserve currency—tracing money from barter and gold to the 1944 Bretton Woods system, the 1967 Gold Pool collapse, the 1970s Saudi Petrodollar pact, and modern sanctions.",
+      "file": "content/flows/why-dollar-global-currency.json",
+      "is_published": true
+    },
+    {
+      "id": "hamas-israel-conflict",
+      "title": "Hamas-Israel Conflict Explained",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "duration": "34:00",
+      "topicGroup": "Geopolitics & Society",
+      "nodeCount": 6,
+      "summary": "A complete historical and geopolitical breakdown of the Israel-Palestine and Hamas-Israel conflict—from the 1947 UN Partition Plan and Arab-Israeli wars to the rise of Fatah & Hamas, Gaza's tunnel network, the 2021 Jerusalem escalation, October 7, and global reactions.",
+      "file": "content/flows/hamas-israel-conflict.json",
+      "is_published": true
+    },
+    {
+      "id": "reality-of-reservation",
+      "title": "Reality Of Reservation",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "duration": "29:00",
+      "topicGroup": "Geopolitics & Society",
+      "nodeCount": 6,
+      "summary": "An objective historical and constitutional breakdown of India's reservation system—exploring caste stratification, representation vs. poverty alleviation, reformers (Ambedkar, Phule, Periyar), Articles 15 & 16, and the modern merit debate.",
+      "file": "content/flows/reality-of-reservation.json",
+      "is_published": true
+    },
+    {
+      "id": "why-is-iran-at-war",
+      "title": "Why Is Iran at War?",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "duration": "30:00",
+      "topicGroup": "Geopolitics & Society",
+      "nodeCount": 6,
+      "summary": "The deep historical, economic, and geopolitical roots of the US-Israel-Iran conflict—from 1951 oil nationalization and the 1953 CIA/MI6 coup to the US-backed Shah, 'Atoms for Peace', the 1979 Islamic Revolution, petrodollars, and modern proxy/drone warfare.",
+      "file": "content/flows/why-is-iran-at-war.json",
+      "is_published": true
+    },
+    {
+      "id": "master-procrastinator",
+      "title": "Inside the Mind of a Master Procrastinator",
+      "creator": "Tim Urban • TED",
+      "badge": "TED",
+      "duration": "14:03",
+      "topicGroup": "Focus & Skills",
+      "nodeCount": 5,
+      "summary": "Wait But Why creator Tim Urban unpacks the brain of a procrastinator using three characters—the Rational Decision-Maker, the Instant Gratification Monkey, and the Panic Monster—and warns why long-term procrastination without deadlines is the real danger.",
+      "file": "content/flows/master-procrastinator.json",
+      "is_published": true
+    },
+    {
+      "id": "not-take-things-personally",
+      "title": "How Not to Take Things Personally?",
+      "creator": "Frederik Imbo • TEDxMechelen",
+      "badge": "TEDx",
+      "duration": "13:02",
+      "topicGroup": "Focus & Skills",
+      "nodeCount": 6,
+      "summary": "Communication coach and football referee Frederik Imbo reveals the two-sided coin framework ('It's not about me' vs. 'It is about me') to disarm your ego, stop reacting defensively, and choose happiness over always needing to be right.",
+      "file": "content/flows/not-take-things-personally.json",
+      "is_published": true
+    },
+    {
+      "id": "sleep-is-your-superpower",
+      "title": "Sleep Is Your Superpower",
+      "creator": "Dr. Matt Walker • TED",
+      "badge": "TED",
+      "duration": "19:18",
+      "topicGroup": "Health & Sleep",
+      "nodeCount": 5,
+      "summary": "UC Berkeley sleep scientist Dr. Matt Walker reveals how sleep is your life-support system—driving memory consolidation, immune killer cells, heart health, genetic stability, and practical tips for better sleep.",
+      "file": "content/flows/sleep-is-your-superpower.json",
+      "is_published": true
+    },
+    {
+      "id": "start-with-why",
+      "title": "How Great Leaders Inspire Action (Start With Why)",
+      "creator": "Simon Sinek • TED",
+      "badge": "TED",
+      "duration": "18:04",
+      "topicGroup": "Business & Wealth",
+      "nodeCount": 5,
+      "summary": "Simon Sinek introduces The Golden Circle (Why → How → What), grounded in limbic brain biology, and shows through Apple, the Wright Brothers, and Martin Luther King Jr. why people don't buy what you do—they buy why you do it.",
+      "file": "content/flows/start-with-why.json",
+      "is_published": true
+    },
+    {
+      "id": "controlling-your-dopamine",
+      "title": "Controlling Your Dopamine For Motivation, Focus & Satisfaction",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "duration": "2:16:00",
+      "topicGroup": "Focus & Skills",
+      "nodeCount": 6,
+      "summary": "A masterclass on dopamine—explaining baseline vs. peak dynamics ('wave pool'), the pleasure-pain balance, why dopamine stacking causes burnout, and 14 science-backed tools including intermittent rewards, deliberate cold exposure, and effort-driven motivation.",
+      "file": "content/flows/controlling-your-dopamine.json",
+      "is_published": true
+    },
+    {
+      "id": "david-goggins-inner-strength",
+      "title": "David Goggins: How to Build Immense Inner Strength",
+      "creator": "David Goggins × Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "duration": "2:38:00",
+      "topicGroup": "Focus & Skills",
+      "nodeCount": 9,
+      "summary": "A raw, neurobiology-grounded conversation between Dr. Andrew Huberman and David Goggins on willpower, growing the anterior mid-cingulate cortex (aMCC) by doing things you hate, confronting friction, managing negative inner dialogue, and cleaning your mental 'cupboards.'",
+      "file": "content/flows/david-goggins-inner-strength.json",
+      "is_published": true
+    },
+    {
+      "id": "making-breaking-habits",
+      "title": "The Science of Making & Breaking Habits",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "duration": "1:49:00",
+      "topicGroup": "Focus & Skills",
+      "nodeCount": 4,
+      "summary": "The neurobiology of habit formation and breaking bad habits—explaining limbic friction, why habits take 18–254 days (not 21), the 3-Phase daily schedule, task bracketing in the basal ganglia, and the post-execution replacement trick.",
+      "file": "content/flows/making-breaking-habits.json",
+      "is_published": true
+    },
+    {
+      "id": "science-of-muscle-growth",
+      "title": "Science of Muscle Growth, Strength & Muscular Recovery",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "duration": "2:04:00",
+      "topicGroup": "Health & Sleep",
+      "nodeCount": 4,
+      "summary": "How your brain and nervous system control muscle hypertrophy, strength, and recovery—covering motor unit recruitment, lactate as fuel and hormone, optimal weekly sets (10–20), rep ranges, cold-plunge timing, and recovery markers.",
+      "file": "content/flows/science-of-muscle-growth.json",
+      "is_published": true
+    },
+    {
+      "id": "indian-geography-oneshot",
+      "title": "Complete Indian Geography in 1 Shot (UPSC NCERT)",
+      "creator": "PW OnlyIAS English",
+      "badge": "📚 Study Mode",
+      "duration": "08:25:18",
+      "topicGroup": "Education & UPSC",
+      "nodeCount": 12,
+      "summary": "Complete 8.5-hour Class 11 NCERT Indian Physical Geography lecture structured into 12 timestamped study modules—covering India's Location, Physiography, Drainage & Panch Prayag, Monsoon & Jet Streams, Vegetation & Biosphere Reserves, Soils, and Disaster Management with visual diagrams and a full revision checklist.",
+      "file": "content/flows/indian-geography-oneshot.json",
+      "is_published": true
+    }
+  ],
+  "steps": [
+    {
+      "flowId": "first-20-hours",
+      "flowTitle": "The First 20 Hours — How to Learn Anything",
+      "creator": "Josh Kaufman • TEDxCSU",
+      "badge": "TEDx",
+      "topicGroup": "Focus & Skills",
+      "step": 1,
+      "nodeId": "f20-root",
+      "category": "Core Premise",
+      "timestamp": "00:00",
+      "title": "The New Parent's Time Crisis",
+      "short": "How having a newborn forced Josh to figure out how to learn skills with almost zero free time.",
+      "keyPoints": [
+        "Becoming a parent changes your priorities overnight and compresses your free time.",
+        "Without endless free time for trial and error, you need a systematic way to learn quickly.",
+        "This constraint sparked his library and bookstore research into rapid skill acquisition."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "first-20-hours",
+      "flowTitle": "The First 20 Hours — How to Learn Anything",
+      "creator": "Josh Kaufman • TEDxCSU",
+      "badge": "TEDx",
+      "topicGroup": "Focus & Skills",
+      "step": 2,
+      "nodeId": "f20-10k-myth",
+      "category": "Myth Busted",
+      "timestamp": "01:35",
+      "title": "The 10,000-Hour Rule Misconception",
+      "short": "10,000 hours is for world-class mastery, NOT for getting reasonably good at a skill.",
+      "keyPoints": [
+        "10,000 hours ≈ 5 years of full-time 40-hour/week work.",
+        "Anders Ericsson studied world-class experts, not beginners.",
+        "Believing you need 10,000 hours kills curiosity before you even start."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "first-20-hours",
+      "flowTitle": "The First 20 Hours — How to Learn Anything",
+      "creator": "Josh Kaufman • TEDxCSU",
+      "badge": "TEDx",
+      "topicGroup": "Focus & Skills",
+      "step": 3,
+      "nodeId": "f20-20hr-rule",
+      "category": "Breakthrough",
+      "timestamp": "03:10",
+      "title": "The 20-Hour Rule (45 Min × 30 Days)",
+      "short": "Go from knowing nothing to 'reasonably good' in just 20 hours of focused practice.",
+      "keyPoints": [
+        "20 hours = ~45 minutes per day for 1 month (even skipping a couple of days here and there).",
+        "Focuses on the steep initial slope of the skill acquisition curve.",
+        "Works for languages, drawing, programming, cooking, or musical instruments."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "first-20-hours",
+      "flowTitle": "The First 20 Hours — How to Learn Anything",
+      "creator": "Josh Kaufman • TEDxCSU",
+      "badge": "TEDx",
+      "topicGroup": "Focus & Skills",
+      "step": 4,
+      "nodeId": "f20-step1",
+      "category": "Step 1 of 4",
+      "timestamp": "04:15",
+      "title": "1. Deconstruct the Skill",
+      "short": "Break a big, intimidating skill into small sub-skills and practice the most critical ones first.",
+      "keyPoints": [
+        "Decide exactly what you want to be able to do when you're done.",
+        "Break the skill into smaller pieces instead of tackling the whole bundle at once.",
+        "Practice the most important sub-skills first to improve as fast as possible."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "first-20-hours",
+      "flowTitle": "The First 20 Hours — How to Learn Anything",
+      "creator": "Josh Kaufman • TEDxCSU",
+      "badge": "TEDx",
+      "topicGroup": "Focus & Skills",
+      "step": 5,
+      "nodeId": "f20-step2",
+      "category": "Step 2 of 4",
+      "timestamp": "05:10",
+      "title": "2. Learn Enough to Self-Correct",
+      "short": "Study 3–5 resources just enough to spot your own mistakes—don't procrastinate with research.",
+      "keyPoints": [
+        "Limit yourself to 3–5 core resources (books, DVDs, or courses).",
+        "Don't use research as a way to procrastinate on actual practice.",
+        "Learn just enough to notice your own errors and self-edit as you practice."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "first-20-hours",
+      "flowTitle": "The First 20 Hours — How to Learn Anything",
+      "creator": "Josh Kaufman • TEDxCSU",
+      "badge": "TEDx",
+      "topicGroup": "Focus & Skills",
+      "step": 6,
+      "nodeId": "f20-step3",
+      "category": "Step 3 of 4",
+      "timestamp": "06:05",
+      "title": "3. Remove Practice Barriers",
+      "short": "Eliminate distractions (phone, TV, clutter) and keep your tools ready within 20 seconds.",
+      "keyPoints": [
+        "Identify the distractions (television, internet) keeping you from practicing.",
+        "Use a small amount of willpower upfront to remove those barriers.",
+        "Fewer barriers mean you are much more likely to sit down and do the work."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "first-20-hours",
+      "flowTitle": "The First 20 Hours — How to Learn Anything",
+      "creator": "Josh Kaufman • TEDxCSU",
+      "badge": "TEDx",
+      "topicGroup": "Focus & Skills",
+      "step": 7,
+      "nodeId": "f20-step4",
+      "category": "Step 4 of 4",
+      "timestamp": "06:50",
+      "title": "4. Pre-Commit to 20 Hours",
+      "short": "Make a non-negotiable deal with yourself to finish 20 hours, no matter how clumsy you feel.",
+      "keyPoints": [
+        "Pre-commit to practicing for at least 20 hours before you start.",
+        "Expect to feel awkward and 'stupid' at the start—that's the frustration barrier.",
+        "Stick with practice long enough to overcome the barrier and reap the rewards."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "first-20-hours",
+      "flowTitle": "The First 20 Hours — How to Learn Anything",
+      "creator": "Josh Kaufman • TEDxCSU",
+      "badge": "TEDx",
+      "topicGroup": "Focus & Skills",
+      "step": 8,
+      "nodeId": "f20-barrier",
+      "category": "Core Psychology",
+      "timestamp": "07:35",
+      "title": "The Emotional Barrier (Not Intellectual)",
+      "short": "The real obstacle to learning isn't intelligence—it's hating the feeling of being a beginner.",
+      "keyPoints": [
+        "Feeling stupid at the beginning of learning anything new is normal—we're simply scared.",
+        "The major barrier isn't learning tips or tricks; it's emotional.",
+        "Recognizing this emotional barrier helps you push through the first 20 hours."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "first-20-hours",
+      "flowTitle": "The First 20 Hours — How to Learn Anything",
+      "creator": "Josh Kaufman • TEDxCSU",
+      "badge": "TEDx",
+      "topicGroup": "Focus & Skills",
+      "step": 9,
+      "nodeId": "f20-ukulele",
+      "category": "Live Proof",
+      "timestamp": "09:15",
+      "title": "The Ukulele Experiment (4 Chords)",
+      "short": "Josh learned just 4 chords (G, D, Em, and C) and played a mashup of hit pop songs live on stage.",
+      "keyPoints": [
+        "4 chords (G, D, Em, and C) = pretty much any pop song of the past five decades.",
+        "Skipped memorizing hundreds of chords during the first 20 hours.",
+        "Proved that real musical enjoyment comes way before mastery."
+      ],
+      "keywords": "music guitar instrument chords"
+    },
+    {
+      "flowId": "first-20-hours",
+      "flowTitle": "The First 20 Hours — How to Learn Anything",
+      "creator": "Josh Kaufman • TEDxCSU",
+      "badge": "TEDx",
+      "topicGroup": "Focus & Skills",
+      "step": 10,
+      "nodeId": "f20-action",
+      "category": "Your Next Move",
+      "timestamp": "17:30",
+      "title": "Pick Your 20-Hour Skill Today",
+      "short": "Choose one skill you've always wanted to try, set a 45-min daily timer, and start Hour 1.",
+      "keyPoints": [
+        "Pick one skill that turns you on and lights you up (a language, cooking, drawing, etc.).",
+        "Remember the barrier is emotional, not intellectual—push past feeling stupid.",
+        "Put 20 hours into it (~45 minutes a day for a month) and have fun."
+      ],
+      "keywords": "music guitar instrument chords"
+    },
+    {
+      "flowId": "master-your-sleep",
+      "flowTitle": "Master Your Sleep & Be More Alert When Awake",
+      "creator": "Dr. Andrew Huberman • Huberman Lab Essentials",
+      "badge": "Huberman Lab",
+      "topicGroup": "Health & Sleep",
+      "step": 1,
+      "nodeId": "mys-intro",
+      "category": "Foundation",
+      "timestamp": "00:00",
+      "title": "Sleep & Wakefulness Are One System",
+      "short": "Sleep is the bedrock of mental health, physical performance, immune function, and focus.",
+      "keyPoints": [
+        "Sleep restores neural circuits, clears metabolic waste, and consolidates memory.",
+        "Alertness during the day and deep sleep at night are governed by the same master clock.",
+        "Behavioral tools (light, timing, temperature) outperform supplements."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "master-your-sleep",
+      "flowTitle": "Master Your Sleep & Be More Alert When Awake",
+      "creator": "Dr. Andrew Huberman • Huberman Lab Essentials",
+      "badge": "Huberman Lab",
+      "topicGroup": "Health & Sleep",
+      "step": 2,
+      "nodeId": "mys-adenosine",
+      "category": "Force 1: Sleep Hunger",
+      "timestamp": "01:11",
+      "title": "Adenosine & The Caffeine Timing Rule",
+      "short": "Adenosine builds 'sleep pressure' every waking minute; caffeine blocks it temporarily.",
+      "keyPoints": [
+        "Delay caffeine 90–120 minutes after waking so natural morning cortisol clears residual adenosine.",
+        "Avoid caffeine within 8–10 hours of bedtime—even if you can fall asleep, it fragments deep slow-wave sleep.",
+        "Only real sleep (or NSDR) actually clears adenosine from the brain."
+      ],
+      "keywords": "coffee tea morning drink sleepiness tired coffee crash stress morning wake up energy"
+    },
+    {
+      "flowId": "master-your-sleep",
+      "flowTitle": "Master Your Sleep & Be More Alert When Awake",
+      "creator": "Dr. Andrew Huberman • Huberman Lab Essentials",
+      "badge": "Huberman Lab",
+      "topicGroup": "Health & Sleep",
+      "step": 3,
+      "nodeId": "mys-circadian",
+      "category": "Force 2: Master Clock",
+      "timestamp": "03:30",
+      "title": "Circadian Rhythm & The SCN",
+      "short": "Your Suprachiasmatic Nucleus (SCN) synchronizes every organ and cell to a 24-hour cycle.",
+      "keyPoints": [
+        "Every cell in your body has a molecular clock tuned by the SCN.",
+        "Your circadian drive peaks in late morning and dips in early afternoon.",
+        "Light entering the eyes is the #1 signal ('zeitgeber') that sets this clock."
+      ],
+      "keywords": "sleepiness tired coffee crash"
+    },
+    {
+      "flowId": "master-your-sleep",
+      "flowTitle": "Master Your Sleep & Be More Alert When Awake",
+      "creator": "Dr. Andrew Huberman • Huberman Lab Essentials",
+      "badge": "Huberman Lab",
+      "topicGroup": "Health & Sleep",
+      "step": 4,
+      "nodeId": "mys-cortisol-melatonin",
+      "category": "Hormone Timer",
+      "timestamp": "05:08",
+      "title": "The Cortisol–Melatonin Seesaw",
+      "short": "A healthy morning cortisol spike starts a 14–16 hour countdown to nighttime melatonin release.",
+      "keyPoints": [
+        "You want cortisol high in the morning and low at night.",
+        "Late-night cortisol spikes (stress, bright screens, late meals) suppress melatonin.",
+        "Melatonin helps you *fall* asleep, not *stay* asleep."
+      ],
+      "keywords": "stress morning wake up energy"
+    },
+    {
+      "flowId": "master-your-sleep",
+      "flowTitle": "Master Your Sleep & Be More Alert When Awake",
+      "creator": "Dr. Andrew Huberman • Huberman Lab Essentials",
+      "badge": "Huberman Lab",
+      "topicGroup": "Health & Sleep",
+      "step": 5,
+      "nodeId": "mys-morning-light",
+      "category": "Protocol #1",
+      "timestamp": "10:16",
+      "title": "Morning Sunlight Viewing Protocol",
+      "short": "Get 5–15 minutes of outdoor sunlight within 30–60 minutes of waking—no sunglasses.",
+      "keyPoints": [
+        "Sunny day: 5–10 min outside. Overcast day: 15–20 min outside.",
+        "Never wear sunglasses (regular prescription glasses/contacts are fine); don't look through windows (blocks 50%+ of the signal).",
+        "Never stare directly at the sun—just face the general direction of the sky."
+      ],
+      "keywords": "stress morning wake up energy"
+    },
+    {
+      "flowId": "master-your-sleep",
+      "flowTitle": "Master Your Sleep & Be More Alert When Awake",
+      "creator": "Dr. Andrew Huberman • Huberman Lab Essentials",
+      "badge": "Huberman Lab",
+      "topicGroup": "Health & Sleep",
+      "step": 6,
+      "nodeId": "mys-zeitgebers",
+      "category": "Secondary Clocks",
+      "timestamp": "14:12",
+      "title": "Temperature, Exercise & Meal Timing",
+      "short": "Body temperature rises to wake you and must drop 1–3°F to initiate deep sleep.",
+      "keyPoints": [
+        "Keep your bedroom cool (~65°F / 18°C) and use breathable bedding.",
+        "A warm shower/bath before bed actually *cools* your core afterward as blood rushes to the skin.",
+        "Morning exercise & consistent meal times reinforce your circadian rhythm."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "master-your-sleep",
+      "flowTitle": "Master Your Sleep & Be More Alert When Awake",
+      "creator": "Dr. Andrew Huberman • Huberman Lab Essentials",
+      "badge": "Huberman Lab",
+      "topicGroup": "Health & Sleep",
+      "step": 7,
+      "nodeId": "mys-evening-light",
+      "category": "Protocol #2",
+      "timestamp": "16:08",
+      "title": "Sunset Buffer & Night Light Hygiene",
+      "short": "View evening sunset light to protect against blue light; dim overhead lights after 9 PM.",
+      "keyPoints": [
+        "Step outside for 5–10 minutes near sunset to set an evening circadian anchor.",
+        "Switch off bright overhead LEDs at night; use low-placed warm lamps or dimmers.",
+        "Dim phone/laptop screens to minimum brightness or use warm night-shift modes."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "master-your-sleep",
+      "flowTitle": "Master Your Sleep & Be More Alert When Awake",
+      "creator": "Dr. Andrew Huberman • Huberman Lab Essentials",
+      "badge": "Huberman Lab",
+      "topicGroup": "Health & Sleep",
+      "step": 8,
+      "nodeId": "mys-nsdr",
+      "category": "Recovery Protocol",
+      "timestamp": "24:31",
+      "title": "Napping & Non-Sleep Deep Rest (NSDR)",
+      "short": "Use 10–20 min NSDR or short <20 min naps to restore dopamine and neuroplasticity.",
+      "keyPoints": [
+        "Keep naps under 20–30 minutes (or a full 90-min cycle) and never too close to bedtime.",
+        "Practice 10–20 minutes of guided NSDR when tired, stressed, or after intense learning.",
+        "NSDR replenishes baseline dopamine and accelerates memory consolidation."
+      ],
+      "keywords": "motivation focus reward addiction"
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 1,
+      "nodeId": "bb-01-intro",
+      "category": "01 • Intro",
+      "timestamp": "00:00",
+      "title": "The Real-Economy Unicorn Blueprint",
+      "short": "Why 'boring' B2B industrial sectors create far more durable wealth than flashy consumer apps.",
+      "keyPoints": [
+        "Real-economy B2B markets have massive annual transaction volumes.",
+        "Fewer competitors chase 'boring' sectors, leaving huge room for disciplined operators.",
+        "Profitability and cash flow beat vanity GMV from day one."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 2,
+      "nodeId": "bb-02-nocashburn",
+      "category": "02 • Unit Economics",
+      "timestamp": "03:37",
+      "title": "Build ₹1,000 Cr Without Burning Cash",
+      "short": "Never subsidize a broken business model with VC money—make positive margin on every order.",
+      "keyPoints": [
+        "Unit economics must be positive from the very first transaction.",
+        "Treat VC equity as growth fuel, never as a Band-Aid for negative margins.",
+        "Track working capital days (inventory + receivables − payables) daily."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 3,
+      "nodeId": "bb-03-msme-finance",
+      "category": "03 • Core Problem",
+      "timestamp": "06:20",
+      "title": "Solving India's MSME Financing Gap",
+      "short": "Small manufacturers don't lack demand—they lack timely, affordable working capital.",
+      "keyPoints": [
+        "MSMEs often pay exorbitant informal interest rates just to keep factories running.",
+        "Solving raw-material procurement AND credit together creates massive stickiness.",
+        "Oxyzo (OfBusiness's NBFC arm) was born directly from this insight."
+      ],
+      "keywords": "small business loan startup factory"
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 4,
+      "nodeId": "bb-04-how-money",
+      "category": "04 • Business Model",
+      "timestamp": "10:11",
+      "title": "How OfBusiness Makes Money Per Order",
+      "short": "The dual engine: bulk raw-material aggregation margin + embedded working-capital yield.",
+      "keyPoints": [
+        "Bulk procurement creates a price advantage SMEs can't get alone.",
+        "Embedded credit (via Oxyzo) earns healthy net interest margin.",
+        "Because credit is tied to actual raw material purchase, default risk drops dramatically."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 5,
+      "nodeId": "bb-05-construction",
+      "category": "05 • Supply Chain",
+      "timestamp": "15:34",
+      "title": "How Construction Supply Chains Work",
+      "short": "Fragmented middlemen, regional price opacity, and logistics inefficiencies create huge moats.",
+      "keyPoints": [
+        "Infrastructure and construction materials are hyper-local due to freight costs.",
+        "Reliable on-time delivery matters more to contractors than a 1% price cut.",
+        "Data on regional demand lets you position inventory smarter than local traders."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 6,
+      "nodeId": "bb-06-credit-trust",
+      "category": "06 • Market Reality",
+      "timestamp": "21:32",
+      "title": "Why Traders Distrust & How Credit Works",
+      "short": "In unorganized B2B trade, delayed payments and quality disputes break trust—underwriting fixes it.",
+      "keyPoints": [
+        "Always underwrite the end-project and the buyer's buyer, not just balance sheets.",
+        "Standardize quality checks at dispatch to eliminate payment-delay excuses.",
+        "Data + physical field verification beats pure algorithm-only lending in India."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 7,
+      "nodeId": "bb-07-teenager",
+      "category": "07 • Career Advice",
+      "timestamp": "42:05",
+      "title": "Should You Start a Business as a Teenager?",
+      "short": "Experiment early to build hustle, but don't skip learning how real organizations operate.",
+      "keyPoints": [
+        "Early side-hustles build zero-to-one sales confidence.",
+        "Working under great operators exposes you to institutional discipline.",
+        "Compounding skills in your early 20s pays off for decades."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 8,
+      "nodeId": "bb-08-chemicals",
+      "category": "08 • Mega Sector",
+      "timestamp": "59:15",
+      "title": "India's $300B Industrial Chemicals Opportunity",
+      "short": "Specialty & industrial chemicals are India's quiet export and domestic manufacturing powerhouse.",
+      "keyPoints": [
+        "Global buyers are actively seeking reliable non-Chinese chemical suppliers.",
+        "High SKU complexity creates defensible moats once you master compliance & logistics.",
+        "Value-added manufacturing beats pure trading over a 10-year horizon."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 9,
+      "nodeId": "bb-09-spot-opp",
+      "category": "09 • Strategy",
+      "timestamp": "1:09:42",
+      "title": "How to Spot Big Opportunities Anywhere",
+      "short": "Look for large markets with high fragmentation, fat middleman margins, and unhappy buyers.",
+      "keyPoints": [
+        "Size of the pond matters: a 5% margin in a $50B market beats 50% in a $10M market.",
+        "Follow customer complaints in traditional, non-digital industries.",
+        "Test demand with real paid pilots before building heavy software."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 10,
+      "nodeId": "bb-10-trust",
+      "category": "10 • Core Value",
+      "timestamp": "1:19:36",
+      "title": "Why Trust Is Everything in Business",
+      "short": "In B2B, your word on pricing, delivery, and payment is your strongest compounding asset.",
+      "keyPoints": [
+        "Honor commitments even when short-term market prices move against you.",
+        "Reputation travels faster than marketing in tight-knit B2B clusters.",
+        "Trust compounds: it unlocks larger deals without extra sales effort."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 11,
+      "nodeId": "bb-11-mistakes",
+      "category": "11 • Crisis Control",
+      "timestamp": "1:24:35",
+      "title": "How to Handle Costly Business Mistakes",
+      "short": "Acknowledge losses fast, cap the downside immediately, and turn post-mortems into SOPs.",
+      "keyPoints": [
+        "Never throw good money after bad to 'save face.'",
+        "Separate honest execution mistakes from integrity violations.",
+        "Document every failure into a concrete guardrail for the whole team."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 12,
+      "nodeId": "bb-12-pitch",
+      "category": "12 • Fundraising",
+      "timestamp": "1:46:20",
+      "title": "How to Pitch Investors the Right Way",
+      "short": "Lead with real numbers, customer retention, and unit economics—not buzzwords.",
+      "keyPoints": [
+        "Know your numbers cold (margins, cohorts, CAC, payback, working capital).",
+        "Be brutally honest about risks—investors respect self-aware founders.",
+        "Show proof of execution before asking for big checks."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 13,
+      "nodeId": "bb-13-executor",
+      "category": "13 • Hiring",
+      "timestamp": "1:49:52",
+      "title": "How to Spot a Great Business Executor",
+      "short": "Look for extreme ownership, speed of follow-through, and comfort with ground-level detail.",
+      "keyPoints": [
+        "Test for bias to action and how they handled past failures.",
+        "Great executors know the micro-details of their customers and numbers.",
+        "Hungry generalists often outperform passive pedigree hires."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 14,
+      "nodeId": "bb-14-firing",
+      "category": "14 • Leadership",
+      "timestamp": "1:53:14",
+      "title": "How to Fire Employees the Right Way",
+      "short": "Give clear feedback early; if it's still a mismatch, part ways swiftly, fairly, and respectfully.",
+      "keyPoints": [
+        "Slow to fire destroys high-performance culture faster than anything else.",
+        "Be transparent, respectful, and fair with severance/transition.",
+        "Always audit your own hiring process after a bad fit."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 15,
+      "nodeId": "bb-15-balance",
+      "category": "15 • Founder Reality",
+      "timestamp": "1:54:18",
+      "title": "Why He Rejects 'Work-Life Balance'",
+      "short": "Building a category-defining company requires intense seasons of obsession and trade-offs.",
+      "keyPoints": [
+        "Out-working and out-learning competitors compounds in the early years.",
+        "Align with your family/partners honestly about the demands of the journey.",
+        "Find energy from mission and winning—not forced clock-watching."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 16,
+      "nodeId": "bb-16-culture",
+      "category": "16 • Organization",
+      "timestamp": "1:57:45",
+      "title": "Building a High-Performance Culture",
+      "short": "Culture isn't posters on a wall—it's who gets rewarded, promoted, and tolerated.",
+      "keyPoints": [
+        "Share wealth meaningfully via ESOPs so employees think like owners.",
+        "Eliminate office politics by tying rewards to transparent metrics.",
+        "Promote internally from your sharpest performers."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 17,
+      "nodeId": "bb-17-3step-culture",
+      "category": "17 • Framework",
+      "timestamp": "2:06:25",
+      "title": "The 3-Step Work Culture Framework",
+      "short": "1) Hire hungry talent, 2) Give massive ownership + clarity, 3) Reward wins & prune non-performers.",
+      "keyPoints": [
+        "Step 1: Filter ruthlessly for hunger and integrity at entry.",
+        "Step 2: Give clear P&L/KPI ownership without micromanaging.",
+        "Step 3: Reward outliers disproportionately and enforce standards."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 18,
+      "nodeId": "bb-18-pain",
+      "category": "18 • Resilience",
+      "timestamp": "2:17:09",
+      "title": "Why Founders Need High Pain Tolerance",
+      "short": "Long-term entrepreneurship is a series of crises—your job is to stay calm when everything breaks.",
+      "keyPoints": [
+        "Expect problems every single week; normalize crisis management.",
+        "Stay calm so your team stays calm.",
+        "Longevity in the game beats short bursts of brilliance."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 19,
+      "nodeId": "bb-19-sales",
+      "category": "19 • Sales Mastery",
+      "timestamp": "2:24:42",
+      "title": "Why Great Salespeople Are Great Listeners",
+      "short": "Stop pitching features—listen for the buyer's real bottleneck, fear, and margin pressure.",
+      "keyPoints": [
+        "Listen to uncover unspoken operational and financial pain.",
+        "Speak the customer's language, not corporate jargon.",
+        "Follow through reliably—post-sale service wins the next 10 orders."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "boring-business-masterclass",
+      "flowTitle": "Boring Business Masterclass: ₹1000 Cr Opportunity",
+      "creator": "Asish Mohapatra (OfBusiness) × Raj Shamani • FO567",
+      "badge": "Raj Shamani • 3h+",
+      "topicGroup": "Business & Wealth",
+      "step": 20,
+      "nodeId": "bb-20-debt-equity",
+      "category": "20 • Capital Strategy",
+      "timestamp": "2:29:57",
+      "title": "Debt vs. Equity: Which Is Better?",
+      "short": "Use equity to build moats and absorb early risk; use debt only when cash flows are predictable.",
+      "keyPoints": [
+        "Early-stage / uncertain R&D: raise Equity.",
+        "Predictable working capital & proven unit economics: use Debt.",
+        "Never use short-term debt to fund long-term or loss-making bets."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 1,
+      "nodeId": "hmd-01-intro",
+      "category": "01 • Intro",
+      "timestamp": "00:00",
+      "title": "Intro: Building a Dangerous Mind",
+      "short": "Why mental toughness is a biological skill built through daily habits, not motivational quotes.",
+      "keyPoints": [
+        "Mental strength is trainable via physiology—light, breath, sleep, and friction.",
+        "Control your nervous system before trying to control external outcomes."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 2,
+      "nodeId": "hmd-02-who",
+      "category": "02 • Background",
+      "timestamp": "02:53",
+      "title": "Who Is Andrew Huberman?",
+      "short": "From a turbulent youth and skateboarding to Stanford neurobiology professor and global educator.",
+      "keyPoints": [
+        "Early struggles gave him firsthand empathy for people rebuilding their lives.",
+        "Science became his anchor for understanding why humans suffer and how they recover."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 3,
+      "nodeId": "hmd-03-cortisol",
+      "category": "03 • Morning Protocol",
+      "timestamp": "06:16",
+      "title": "The Morning Cortisol Hack",
+      "short": "Use early outdoor sunlight + hydration + movement to spike morning cortisol cleanly.",
+      "keyPoints": [
+        "Step outside for 5–15 minutes shortly after waking (no sunglasses).",
+        "Delay caffeine 90 minutes so natural cortisol clears morning grogginess."
+      ],
+      "keywords": "coffee tea morning drink stress morning wake up energy"
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 4,
+      "nodeId": "hmd-04-hrv",
+      "category": "04 • Physiology",
+      "timestamp": "17:37",
+      "title": "HRV & The Power of Breathwork",
+      "short": "Exhaling longer than you inhale slows your heart rate via the vagus nerve and raises HRV.",
+      "keyPoints": [
+        "Inhales accelerate heart rate; extended exhales activate the parasympathetic brake.",
+        "Use 1–3 Physiological Sighs anytime stress spikes in real time."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 5,
+      "nodeId": "hmd-05-overthinking",
+      "category": "05 • Mental Control",
+      "timestamp": "24:01",
+      "title": "The Simple Trick to Stop Overthinking",
+      "short": "Shift from narrow tunnel vision to wide panoramic vision—or take immediate physical action.",
+      "keyPoints": [
+        "Dilate your gaze to panoramic vision to calm the amygdala.",
+        "Don't try to out-think rumination—use breath or movement to break state."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 6,
+      "nodeId": "hmd-06-yoganidra",
+      "category": "06 • Deep Rest",
+      "timestamp": "31:02",
+      "title": "Yoga Nidra, Sleep & Falling Asleep Faster",
+      "short": "Use NSDR / Yoga Nidra body scans and slow exhales to transition into sleep without forcing it.",
+      "keyPoints": [
+        "Listen to a 10–20 minute NSDR / Yoga Nidra script when struggling to sleep or mid-afternoon.",
+        "Keep your bedroom cool (~18°C / 65°F) and dark."
+      ],
+      "keywords": "motivation focus reward addiction"
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 7,
+      "nodeId": "hmd-07-supplements",
+      "category": "07 • Compounds",
+      "timestamp": "36:46",
+      "title": "Sleep, Ashwagandha, Nicotine & Cortisol",
+      "short": "Supplements are secondary—understand how ashwagandha blunts cortisol and why nicotine hooks focus.",
+      "keyPoints": [
+        "Never use supplements to compensate for terrible sleep or light habits.",
+        "Cycle adaptogens like ashwagandha rather than taking them year-round.",
+        "Avoid smoking/vaping; understand neurochemistry before touching stimulants."
+      ],
+      "keywords": "stress morning wake up energy motivation focus reward addiction"
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 8,
+      "nodeId": "hmd-08-knowthyself",
+      "category": "08 • Self-Awareness",
+      "timestamp": "44:37",
+      "title": "\"Know Thyself\": Reaching Your Potential",
+      "short": "Audit your energy peaks, stress triggers, and natural strengths instead of copying someone else's routine.",
+      "keyPoints": [
+        "Observe your personal ultradian energy peaks across 7 days.",
+        "Self-knowledge prevents burnout from copying incompatible routines."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 9,
+      "nodeId": "hmd-09-realwork",
+      "category": "09 • Deep Work",
+      "timestamp": "51:45",
+      "title": "How Much Real Work Can You Sustain Daily?",
+      "short": "Most top performers can sustain 2–3 intense 90-minute deep-work bouts per day—not 16 hours.",
+      "keyPoints": [
+        "Protect two 90-minute deep-work blocks daily with zero distractions.",
+        "Take 10–20 minutes of non-screen rest between intense blocks."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 10,
+      "nodeId": "hmd-10-career3",
+      "category": "10 • Career Model",
+      "timestamp": "54:12",
+      "title": "3-Stage Career: Grind, Regulate & Master",
+      "short": "Early career requires relentless volume (Grind); mid-career needs systems (Regulate); mastery compounds.",
+      "keyPoints": [
+        "Don't optimize for 'chill' too early before building real skill leverage.",
+        "Transition from raw hustle to regulated systems as responsibility grows."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 11,
+      "nodeId": "hmd-11-fame",
+      "category": "11 • Psychology of Success",
+      "timestamp": "1:11:27",
+      "title": "Why Fame Can Destroy Performers",
+      "short": "External validation hijacks your dopamine system and disconnects you from the craft that got you there.",
+      "keyPoints": [
+        "Anchor your identity to daily craft and service, not applause.",
+        "Keep close, honest friends who treat you the same as before success."
+      ],
+      "keywords": "motivation focus reward addiction"
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 12,
+      "nodeId": "hmd-12-choking",
+      "category": "12 • High Stakes",
+      "timestamp": "1:24:26",
+      "title": "The Neuroscience of Choking Under Pressure",
+      "short": "Choking happens when excess prefrontal over-monitoring disrupts automatic motor/skill execution.",
+      "keyPoints": [
+        "Practice under mild stress (timers, audiences, fatigue) so pressure feels familiar.",
+        "Before performing, use a Physiological Sigh and focus on one external cue."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 13,
+      "nodeId": "hmd-13-survival",
+      "category": "13 • Evolution",
+      "timestamp": "1:34:53",
+      "title": "Built for Survival or Success?",
+      "short": "Your brain evolved to keep you alive and conserve energy—not to make you happy or successful.",
+      "keyPoints": [
+        "Expect resistance whenever you step outside familiar territory.",
+        "Use conscious prefrontal goals to override default comfort-seeking."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 14,
+      "nodeId": "hmd-14-learn",
+      "category": "14 • Learning",
+      "timestamp": "1:38:00",
+      "title": "How to Actually Learn From Podcasts & Books",
+      "short": "Passive consumption fades in days; active recall, note-taking, and teaching lock in neuroplasticity.",
+      "keyPoints": [
+        "Write down 1–3 actionable takeaways after every episode or chapter.",
+        "Pause for 10 seconds during reading/listening to let the hippocampus replay the concept."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 15,
+      "nodeId": "hmd-15-wellness",
+      "category": "15 • Balance",
+      "timestamp": "1:41:46",
+      "title": "When Wellness Becomes the Problem",
+      "short": "Obsessing over every biomarker and 2-hour morning routine becomes its own source of stress.",
+      "keyPoints": [
+        "Aim for 80% consistency, not rigid 100% perfection.",
+        "Never let tracking devices create more anxiety than they solve."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 16,
+      "nodeId": "hmd-16-games",
+      "category": "16 • Resilience",
+      "timestamp": "1:50:08",
+      "title": "Top 3 Mental Games to Build Resilience",
+      "short": "Deliberately do small hard things daily to grow your anterior mid-cingulate cortex (aMCC).",
+      "keyPoints": [
+        "Pick one daily 'micro-suck' task and execute it without negotiating.",
+        "Notice the urge to quit, breathe through it, and stay 10 seconds longer."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 17,
+      "nodeId": "hmd-17-energy",
+      "category": "17 • Mindset",
+      "timestamp": "1:59:19",
+      "title": "Turn Other People's Energy Into Fuel",
+      "short": "Convert envy, rivalry, or skeptics' doubt into clean competitive energy without bitterness.",
+      "keyPoints": [
+        "Admire excellence in others—it calibrates your own standards upward.",
+        "Channel negative energy from doubters into quiet daily work."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 18,
+      "nodeId": "hmd-18-grief",
+      "category": "18 • Grief",
+      "timestamp": "2:03:35",
+      "title": "Losing Three Mentors: Processing Grief",
+      "short": "Grief is a state of neural longing—honor the bond while gradually updating your brain's map.",
+      "keyPoints": [
+        "Grief is love with nowhere to go; don't suppress it entirely.",
+        "Carry forward your mentors' values and standards in your own work."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 19,
+      "nodeId": "hmd-19-rockbottom",
+      "category": "19 • Recovery",
+      "timestamp": "2:12:06",
+      "title": "What to Do When You Hit Rock Bottom",
+      "short": "Shrink your time horizon to the next hour: sleep, sunlight, movement, and one honest step.",
+      "keyPoints": [
+        "Zoom in to a 1-hour or 1-day survival horizon.",
+        "Restore physiological anchors first—mood follows biology."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 20,
+      "nodeId": "hmd-20-hardship",
+      "category": "20 • Neuroplasticity",
+      "timestamp": "2:20:53",
+      "title": "Can Hardship Rewire Your Brain?",
+      "short": "Adversity triggers high neurochemical arousal—how you respond decides whether it scars or strengthens.",
+      "keyPoints": [
+        "Stress opens the neuroplasticity gate; intentional reflection directs the rewiring.",
+        "Post-traumatic growth comes from extracting meaning and agency."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 21,
+      "nodeId": "hmd-21-ai-screens",
+      "category": "21 • Digital Age",
+      "timestamp": "2:23:53",
+      "title": "AI, Social Media & Screen Time",
+      "short": "Endless short-form feeds fragment attention and flatten natural dopamine; use tools intentionally.",
+      "keyPoints": [
+        "Set hard boundaries on short-form feeds, especially morning and late night.",
+        "Use AI as a thought partner, not a substitute for doing hard cognitive work."
+      ],
+      "keywords": "motivation focus reward addiction"
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 22,
+      "nodeId": "hmd-22-producer",
+      "category": "22 • Identity Shift",
+      "timestamp": "2:25:56",
+      "title": "Stop Being a Consumer: Become a Producer",
+      "short": "Real confidence and satisfaction come from creating value, not endlessly consuming content.",
+      "keyPoints": [
+        "Flip your daily ratio: create before you consume.",
+        "Ship imperfect work consistently to build momentum."
+      ],
+      "keywords": "motivation focus reward addiction"
+    },
+    {
+      "flowId": "huberman-mentally-dangerous",
+      "flowTitle": "Become Mentally Dangerous With These Daily Habits",
+      "creator": "Dr. Andrew Huberman × Raj Shamani • FO556",
+      "badge": "FO556 • 2.5h+",
+      "topicGroup": "Focus & Skills",
+      "step": 23,
+      "nodeId": "hmd-23-love",
+      "category": "23 • Closing",
+      "timestamp": "2:30:00",
+      "title": "Why Is Love Difficult to Understand?",
+      "short": "Love blends dopamine, oxytocin, and vulnerability—it can't be optimized like a spreadsheet.",
+      "keyPoints": [
+        "Deep relationships require presence and vulnerability, not efficiency.",
+        "Protect your closest human bonds—they are the ultimate predictor of longevity and joy."
+      ],
+      "keywords": "motivation focus reward addiction"
+    },
+    {
+      "flowId": "sahar-yousef-focus",
+      "flowTitle": "10X Your Focus & Memory (Neuroscientist's Guide)",
+      "creator": "Dr. Sahar Yousef (UC Berkeley) × Raj Shamani • FO559",
+      "badge": "FO559 • 2h+",
+      "topicGroup": "Focus & Skills",
+      "step": 1,
+      "nodeId": "sy-01-intro",
+      "category": "01 • Intro",
+      "timestamp": "00:00",
+      "title": "Intro: Reclaiming Your Attention",
+      "short": "Why modern knowledge workers feel mentally exhausted despite working fewer physical hours.",
+      "keyPoints": [
+        "Cognitive fatigue comes from constant context-switching, not just hard work.",
+        "Focus is a trainable biological state governed by brain networks."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sahar-yousef-focus",
+      "flowTitle": "10X Your Focus & Memory (Neuroscientist's Guide)",
+      "creator": "Dr. Sahar Yousef (UC Berkeley) × Raj Shamani • FO559",
+      "badge": "FO559 • 2h+",
+      "topicGroup": "Focus & Skills",
+      "step": 2,
+      "nodeId": "sy-02-who",
+      "category": "02 • Background",
+      "timestamp": "03:16",
+      "title": "Who Is Dr. Sahar Yousef?",
+      "short": "UC Berkeley cognitive neuroscientist advising founders, executives, and high-stakes teams.",
+      "keyPoints": [
+        "Bridges academic neuroscience with practical workplace rituals.",
+        "Studies how environment and digital habits alter executive function."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sahar-yousef-focus",
+      "flowTitle": "10X Your Focus & Memory (Neuroscientist's Guide)",
+      "creator": "Dr. Sahar Yousef (UC Berkeley) × Raj Shamani • FO559",
+      "badge": "FO559 • 2h+",
+      "topicGroup": "Focus & Skills",
+      "step": 3,
+      "nodeId": "sy-03-biology",
+      "category": "03 • Core Biology",
+      "timestamp": "05:50",
+      "title": "The Biology of Brain, Focus & Motivation",
+      "short": "Your brain consumes ~20% of your body's energy and ruthlessly conserves glucose for what feels urgent.",
+      "keyPoints": [
+        "Prefrontal cortex willpower depletes across the day.",
+        "Schedule your hardest cognitive work during your biological peak hours."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sahar-yousef-focus",
+      "flowTitle": "10X Your Focus & Memory (Neuroscientist's Guide)",
+      "creator": "Dr. Sahar Yousef (UC Berkeley) × Raj Shamani • FO559",
+      "badge": "FO559 • 2h+",
+      "topicGroup": "Focus & Skills",
+      "step": 4,
+      "nodeId": "sy-04-billionaire",
+      "category": "04 • Peak Mindset",
+      "timestamp": "09:19",
+      "title": "The \"Billionaire Brain\": Feeling Limitless",
+      "short": "Ultra-achievers protect their cognitive bandwidth ruthlessly and treat attention as sacred capital.",
+      "keyPoints": [
+        "Guard your calendar like a balance sheet.",
+        "Eliminate trivial daily decisions to preserve mental clarity."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sahar-yousef-focus",
+      "flowTitle": "10X Your Focus & Memory (Neuroscientist's Guide)",
+      "creator": "Dr. Sahar Yousef (UC Berkeley) × Raj Shamani • FO559",
+      "badge": "FO559 • 2h+",
+      "topicGroup": "Focus & Skills",
+      "step": 5,
+      "nodeId": "sy-05-identity",
+      "category": "05 • Belief Rewiring",
+      "timestamp": "14:09",
+      "title": "Rewire Your Identity & Change Beliefs",
+      "short": "Your brain filters reality to match who you believe you are—upgrade identity before habits.",
+      "keyPoints": [
+        "Replace 'I have to focus' with 'I am someone who protects deep work.'",
+        "Collect small daily wins to give your brain evidence of your new identity."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sahar-yousef-focus",
+      "flowTitle": "10X Your Focus & Memory (Neuroscientist's Guide)",
+      "creator": "Dr. Sahar Yousef (UC Berkeley) × Raj Shamani • FO559",
+      "badge": "FO559 • 2h+",
+      "topicGroup": "Focus & Skills",
+      "step": 6,
+      "nodeId": "sy-06-ifthen",
+      "category": "06 • Execution Tool",
+      "timestamp": "26:59",
+      "title": "Why Vague Goals Fail: If-Then Plans",
+      "short": "Use Implementation Intentions ('If X happens at Time Y, then I will do Z') to automate action.",
+      "keyPoints": [
+        "Format: 'If it is 9:00 AM at my desk, then I will put my phone in a drawer and write for 45 min.'",
+        "Shrink habits down to tiny, friction-free starting reps."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sahar-yousef-focus",
+      "flowTitle": "10X Your Focus & Memory (Neuroscientist's Guide)",
+      "creator": "Dr. Sahar Yousef (UC Berkeley) × Raj Shamani • FO559",
+      "badge": "FO559 • 2h+",
+      "topicGroup": "Focus & Skills",
+      "step": 7,
+      "nodeId": "sy-07-addiction",
+      "category": "07 • Habit Breaking",
+      "timestamp": "32:12",
+      "title": "Psychology of Addiction & Breaking Habits",
+      "short": "Addiction thrives on invisible cues and instant relief—add friction and swap the reward.",
+      "keyPoints": [
+        "Make bad habits invisible and inconvenient.",
+        "Identify the emotional trigger (boredom, anxiety) behind the urge."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sahar-yousef-focus",
+      "flowTitle": "10X Your Focus & Memory (Neuroscientist's Guide)",
+      "creator": "Dr. Sahar Yousef (UC Berkeley) × Raj Shamani • FO559",
+      "badge": "FO559 • 2h+",
+      "topicGroup": "Focus & Skills",
+      "step": 8,
+      "nodeId": "sy-08-breaks",
+      "category": "08 • Recovery",
+      "timestamp": "42:13",
+      "title": "The Science of Breaks: Rest & Recover",
+      "short": "Scrolling Instagram is NOT a break—your brain only recovers when input stops.",
+      "keyPoints": [
+        "Take a 5–15 minute screen-free break every 60–90 minutes.",
+        "Walk outdoors or look at distant scenery to reset directed attention."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sahar-yousef-focus",
+      "flowTitle": "10X Your Focus & Memory (Neuroscientist's Guide)",
+      "creator": "Dr. Sahar Yousef (UC Berkeley) × Raj Shamani • FO559",
+      "badge": "FO559 • 2h+",
+      "topicGroup": "Focus & Skills",
+      "step": 9,
+      "nodeId": "sy-09-phone",
+      "category": "09 • Digital Hygiene",
+      "timestamp": "50:32",
+      "title": "Why Your Phone Kills Focus (Even Face Down)",
+      "short": "The 'Brain Drain' effect: merely having your phone visible on your desk reduces working memory.",
+      "keyPoints": [
+        "Out of sight = out of mind: keep your phone in another room during deep work.",
+        "Disable all non-human push notifications (badges, banners, alerts)."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sahar-yousef-focus",
+      "flowTitle": "10X Your Focus & Memory (Neuroscientist's Guide)",
+      "creator": "Dr. Sahar Yousef (UC Berkeley) × Raj Shamani • FO559",
+      "badge": "FO559 • 2h+",
+      "topicGroup": "Focus & Skills",
+      "step": 10,
+      "nodeId": "sy-10-multitask",
+      "category": "10 • Attention Myth",
+      "timestamp": "1:03:53",
+      "title": "Why Your Brain Can't Multitask",
+      "short": "You aren't multitasking—you're rapidly task-switching and paying an 'attention residue' tax.",
+      "keyPoints": [
+        "Batch messages/emails into 2–3 scheduled windows per day.",
+        "Work single-threaded: one tab, one task, one timer."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sahar-yousef-focus",
+      "flowTitle": "10X Your Focus & Memory (Neuroscientist's Guide)",
+      "creator": "Dr. Sahar Yousef (UC Berkeley) × Raj Shamani • FO559",
+      "badge": "FO559 • 2h+",
+      "topicGroup": "Focus & Skills",
+      "step": 11,
+      "nodeId": "sy-11-shower",
+      "category": "11 • Creativity",
+      "timestamp": "1:18:42",
+      "title": "Mind-Wandering & \"Shower Thoughts\"",
+      "short": "Brilliant ideas strike in the shower because your brain finally has zero external digital input.",
+      "keyPoints": [
+        "Schedule daily 'boredom'—walks or showers without podcasts or music.",
+        "Keep a small notebook nearby to capture sudden insights."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sahar-yousef-focus",
+      "flowTitle": "10X Your Focus & Memory (Neuroscientist's Guide)",
+      "creator": "Dr. Sahar Yousef (UC Berkeley) × Raj Shamani • FO559",
+      "badge": "FO559 • 2h+",
+      "topicGroup": "Focus & Skills",
+      "step": 12,
+      "nodeId": "sy-12-shortform",
+      "category": "12 • Media Impact",
+      "timestamp": "1:28:42",
+      "title": "Long-Form vs. Short-Form Content",
+      "short": "15-second clips train your brain for rapid novelty, making deep reading feel painfully slow.",
+      "keyPoints": [
+        "Replace 20 minutes of Reels/Shorts with long-form reading or audio.",
+        "Notice how your attention span rebounds within 2 weeks of cutting short-form."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sahar-yousef-focus",
+      "flowTitle": "10X Your Focus & Memory (Neuroscientist's Guide)",
+      "creator": "Dr. Sahar Yousef (UC Berkeley) × Raj Shamani • FO559",
+      "badge": "FO559 • 2h+",
+      "topicGroup": "Focus & Skills",
+      "step": 13,
+      "nodeId": "sy-13-lonely",
+      "category": "13 • Memory & Mood",
+      "timestamp": "1:37:21",
+      "title": "Why Scrolling Makes You Forget & Feel Lonely",
+      "short": "Information overload prevents memory consolidation, while passive feeds simulate—but starve—connection.",
+      "keyPoints": [
+        "Give your brain quiet buffer time after learning something important.",
+        "Prioritize real-world, voice-to-voice human connection over passive feeds."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sahar-yousef-focus",
+      "flowTitle": "10X Your Focus & Memory (Neuroscientist's Guide)",
+      "creator": "Dr. Sahar Yousef (UC Berkeley) × Raj Shamani • FO559",
+      "badge": "FO559 • 2h+",
+      "topicGroup": "Focus & Skills",
+      "step": 14,
+      "nodeId": "sy-14-chemistry",
+      "category": "14 • Brain Chemistry",
+      "timestamp": "1:48:35",
+      "title": "Brain Chemistry of Social Media Addiction",
+      "short": "Variable-ratio reward schedules (like slot machines) keep dopamine spiking unpredictably.",
+      "keyPoints": [
+        "Turn your phone screen to grayscale to strip away visual candy.",
+        "Use app timers or physical separation to break the slot-machine loop."
+      ],
+      "keywords": "motivation focus reward addiction"
+    },
+    {
+      "flowId": "sahar-yousef-focus",
+      "flowTitle": "10X Your Focus & Memory (Neuroscientist's Guide)",
+      "creator": "Dr. Sahar Yousef (UC Berkeley) × Raj Shamani • FO559",
+      "badge": "FO559 • 2h+",
+      "topicGroup": "Focus & Skills",
+      "step": 15,
+      "nodeId": "sy-15-brainmap",
+      "category": "15 • Brain Map 101",
+      "timestamp": "1:53:45",
+      "title": "Brain Map 101: CEN, DMN & Salience Network",
+      "short": "Master the toggle between Central Executive Network (Focus) and Default Mode Network (Creativity).",
+      "keyPoints": [
+        "CEN = Execution & Focus. DMN = Creativity & Rest. Salience = The Switch.",
+        "Healthy brains alternate deliberately between CEN sprints and DMN recovery."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "naxalism-in-india",
+      "flowTitle": "Naxalism in India Explained",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 1,
+      "nodeId": "nax-01-intro",
+      "category": "01 • Overview",
+      "timestamp": "00:00",
+      "title": "India's Longest Internal Conflict",
+      "short": "Why Naxalism became one of independent India's deadliest and most persistent internal security challenges.",
+      "keyPoints": [
+        "Spanned decades across India's central and eastern 'Red Corridor.'",
+        "Rooted in both socio-economic grievances and armed revolutionary ideology."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "naxalism-in-india",
+      "flowTitle": "Naxalism in India Explained",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 2,
+      "nodeId": "nax-02-1967",
+      "category": "02 • 1967 Uprising",
+      "timestamp": "02:30",
+      "title": "The 1967 Naxalbari Peasant Revolt",
+      "short": "How a land dispute in a small West Bengal village sparked an armed movement across India.",
+      "keyPoints": [
+        "Led locally by Kanu Sanyal, Jangal Santhal, and ideologue Charu Mazumdar.",
+        "Triggered a split inside the Communist Party of India (Marxist)."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "naxalism-in-india",
+      "flowTitle": "Naxalism in India Explained",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 3,
+      "nodeId": "nax-03-maoism",
+      "category": "03 • Ideology",
+      "timestamp": "06:15",
+      "title": "Charu Mazumdar & Maoist Strategy",
+      "short": "Rejecting parliamentary democracy in favor of Mao Zedong's 'protracted people's war.'",
+      "keyPoints": [
+        "Shifted focus from peaceful protest to guerrilla warfare.",
+        "Attracted idealistic university youth in Bengal before facing severe state crackdowns in the 1970s."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "naxalism-in-india",
+      "flowTitle": "Naxalism in India Explained",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 4,
+      "nodeId": "nax-04-tribal",
+      "category": "04 • Root Causes",
+      "timestamp": "10:40",
+      "title": "Tribal Displacement & Forest Disputes",
+      "short": "Why the movement took deep root in Chhattisgarh, Jharkhand, Odisha, and Andhra forests.",
+      "keyPoints": [
+        "Dense forests offered natural guerrilla cover.",
+        "Absence of basic governance and local exploitation fueled recruitment."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "naxalism-in-india",
+      "flowTitle": "Naxalism in India Explained",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 5,
+      "nodeId": "nax-05-splinters",
+      "category": "05 • Evolution",
+      "timestamp": "14:50",
+      "title": "Splinter Groups & 2004 Merger (CPI-Maoist)",
+      "short": "From People's War Group (PWG) & MCC to the unified CPI (Maoist) in 2004.",
+      "keyPoints": [
+        "2004 merger unified funding, arms, and intelligence networks.",
+        "Formed the People's Liberation Guerrilla Army (PLGA)."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "naxalism-in-india",
+      "flowTitle": "Naxalism in India Explained",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 6,
+      "nodeId": "nax-06-leaders",
+      "category": "06 • Leadership",
+      "timestamp": "18:20",
+      "title": "Key Commanders: Ganapathy & Basavaraj",
+      "short": "How Muppala Lakshmana Rao (Ganapathy) and Nambala Keshava Rao (Basavaraj) shaped strategy.",
+      "keyPoints": [
+        "Financed operations via 'levies' (extortion) on infrastructure and mining.",
+        "Used IEDs and ambushes against security convoys."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "naxalism-in-india",
+      "flowTitle": "Naxalism in India Explained",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 7,
+      "nodeId": "nax-07-security",
+      "category": "07 • Counter-Insurgency",
+      "timestamp": "22:10",
+      "title": "Specialized Forces: Greyhounds & COBRA",
+      "short": "Why conventional policing failed and how specialized jungle-warfare units turned the tide.",
+      "keyPoints": [
+        "Greyhounds virtually eliminated Maoist presence in Andhra Pradesh.",
+        "Better intelligence, night-vision, and local tribal recruitment shifted momentum."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "naxalism-in-india",
+      "flowTitle": "Naxalism in India Explained",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 8,
+      "nodeId": "nax-08-dev",
+      "category": "08 • Way Forward",
+      "timestamp": "26:45",
+      "title": "Roads, Governance & Surrender Policies",
+      "short": "Security alone isn't enough—roads, mobile towers, schools, and jobs shrink insurgency.",
+      "keyPoints": [
+        "Connectivity breaks Maoist isolation in deep forest pockets.",
+        "Delivering dignity, land rights, and jobs removes the root cause."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "why-dollar-global-currency",
+      "flowTitle": "Why Dollar Is A Global Currency?",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 1,
+      "nodeId": "usd-01-intro",
+      "category": "01 • Hook",
+      "timestamp": "00:00",
+      "title": "Why Does the World Run on US Dollars?",
+      "short": "Even when India buys oil from Saudi Arabia or Russia, why is the bill settled in US Dollars?",
+      "keyPoints": [
+        "Over 80% of global trade invoicing and ~58% of central bank reserves rely on USD.",
+        "Reserve currency status gives America unmatched economic and geopolitical leverage."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "why-dollar-global-currency",
+      "flowTitle": "Why Dollar Is A Global Currency?",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 2,
+      "nodeId": "usd-02-barter",
+      "category": "02 • History",
+      "timestamp": "01:30",
+      "title": "From Barter to Gold & Paper Money",
+      "short": "Barter required a 'double coincidence of wants'; gold solved portability until paper took over.",
+      "keyPoints": [
+        "Gold had intrinsic scarcity and universal acceptance.",
+        "Paper notes began simply as IOU receipts for gold stored in vaults."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "why-dollar-global-currency",
+      "flowTitle": "Why Dollar Is A Global Currency?",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 3,
+      "nodeId": "usd-03-bretton",
+      "category": "03 • 1944 Reset",
+      "timestamp": "08:00",
+      "title": "The Bretton Woods Agreement (1944)",
+      "short": "After WWII, 44 nations pegged their currencies to the US Dollar—and the US pegged USD to Gold ($35/oz).",
+      "keyPoints": [
+        "Created the IMF and World Bank.",
+        "Made the US Dollar 'as good as gold' for international central banks."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "why-dollar-global-currency",
+      "flowTitle": "Why Dollar Is A Global Currency?",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 4,
+      "nodeId": "usd-04-goldpool",
+      "category": "04 • 1967–1971 Crisis",
+      "timestamp": "13:30",
+      "title": "Gold Pool Collapse & The Nixon Shock",
+      "short": "The US printed more dollars than it had gold; in 1971 Nixon ended gold convertibility forever.",
+      "keyPoints": [
+        "1971 'Nixon Shock' ended the gold standard globally.",
+        "Without gold backing, the Dollar needed a new anchor to stay dominant."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "why-dollar-global-currency",
+      "flowTitle": "Why Dollar Is A Global Currency?",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 5,
+      "nodeId": "usd-05-petrodollar",
+      "category": "05 • The Masterstroke",
+      "timestamp": "18:00",
+      "title": "The Petrodollar System (US–Saudi Pact)",
+      "short": "The US offered military protection to Saudi Arabia in exchange for pricing all oil exports in USD.",
+      "keyPoints": [
+        "Every country on Earth needed oil—therefore every country needed US Dollars.",
+        "Created permanent artificial global demand for USD and US debt."
+      ],
+      "keywords": "oil saudi dollar currency"
+    },
+    {
+      "flowId": "why-dollar-global-currency",
+      "flowTitle": "Why Dollar Is A Global Currency?",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 6,
+      "nodeId": "usd-06-sanctions",
+      "category": "06 • Geopolitics",
+      "timestamp": "24:00",
+      "title": "Sanctions & Opposing the Dollar",
+      "short": "Saddam Hussein (Iraq) and Gaddafi (Libya) tried pricing oil outside USD—and faced regime collapse.",
+      "keyPoints": [
+        "Dollar dominance gives the US financial sanction power without firing a shot.",
+        "SWIFT and US Treasury clearance make bypassing USD extremely difficult."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "why-dollar-global-currency",
+      "flowTitle": "Why Dollar Is A Global Currency?",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 7,
+      "nodeId": "usd-07-future",
+      "category": "07 • Today & Future",
+      "timestamp": "28:00",
+      "title": "Why the Dollar Remains Hard to Replace",
+      "short": "Deep US capital markets, rule of law, tech leadership, and military reach keep USD on top—for now.",
+      "keyPoints": [
+        "De-dollarisation is a slow multi-decade trend, not an overnight switch.",
+        "Trust, liquidity, and military backing form the Dollar's ultimate moat."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "hamas-israel-conflict",
+      "flowTitle": "Hamas-Israel Conflict Explained",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 1,
+      "nodeId": "hi-01-overview",
+      "category": "01 • Context",
+      "timestamp": "00:00",
+      "title": "Why This Conflict Runs Decades Deep",
+      "short": "Understanding the Hamas-Israel war requires going back to post-WWI British rule and 1947.",
+      "keyPoints": [
+        "Both Jews and Palestinian Arabs have deep historical ties to the land.",
+        "Modern borders were shaped after the fall of the Ottoman Empire and British Mandate."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "hamas-israel-conflict",
+      "flowTitle": "Hamas-Israel Conflict Explained",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 2,
+      "nodeId": "hi-02-1947",
+      "category": "02 • 1947–1967",
+      "timestamp": "04:00",
+      "title": "1947 UN Partition Plan & Wars",
+      "short": "The UN proposed two states; Arab nations rejected it, leading to the 1948 and 1967 wars.",
+      "keyPoints": [
+        "1948 war displaced ~700,000 Palestinians (the Nakba).",
+        "1967 Six-Day War established Israel's control over Gaza and the West Bank."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "hamas-israel-conflict",
+      "flowTitle": "Hamas-Israel Conflict Explained",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 3,
+      "nodeId": "hi-03-fatah-hamas",
+      "category": "03 • Factions",
+      "timestamp": "10:00",
+      "title": "Fatah vs. The Rise of Hamas (1987)",
+      "short": "How Hamas evolved from a religious charity network into an armed rival to the PLO/Fatah.",
+      "keyPoints": [
+        "Fatah governs the West Bank (Palestinian Authority); Hamas controls Gaza.",
+        "Israel and Egypt imposed a tight land, sea, and air blockade on Gaza after 2007."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "hamas-israel-conflict",
+      "flowTitle": "Hamas-Israel Conflict Explained",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 4,
+      "nodeId": "hi-04-tunnels",
+      "category": "04 • Infrastructure",
+      "timestamp": "15:30",
+      "title": "Gaza's Tunnels & Iranian Support",
+      "short": "Underground 'Gaza Metro' tunnels, smuggled components, and regional backing from Iran.",
+      "keyPoints": [
+        "Rockets are often assembled locally from scavenged pipes and smuggled parts.",
+        "Dense urban population above tunnels makes military operations devastating for civilians."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "hamas-israel-conflict",
+      "flowTitle": "Hamas-Israel Conflict Explained",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 5,
+      "nodeId": "hi-05-oct7",
+      "category": "05 • Escalation",
+      "timestamp": "21:00",
+      "title": "2021 Jerusalem Clashes to October 7",
+      "short": "Sheikh Jarrah, Al-Aqsa tensions, and the unprecedented October 7 surprise attack on Israel.",
+      "keyPoints": [
+        "October 7 shocked Israel's intelligence and Iron Dome defense assumptions.",
+        "Triggered widespread destruction and a severe humanitarian crisis in Gaza."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "hamas-israel-conflict",
+      "flowTitle": "Hamas-Israel Conflict Explained",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 6,
+      "nodeId": "hi-06-global",
+      "category": "06 • World Stance",
+      "timestamp": "28:00",
+      "title": "US, Russia & India's Balancing Act",
+      "short": "How global powers reacted—and why India supports counter-terrorism while backing a Two-State solution.",
+      "keyPoints": [
+        "Threatens the India-Middle East-Europe Economic Corridor (IMEC).",
+        "Highlights deep diplomatic divisions between the West and the Global South."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "reality-of-reservation",
+      "flowTitle": "Reality Of Reservation",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 1,
+      "nodeId": "res-01-intro",
+      "category": "01 • Framing",
+      "timestamp": "00:00",
+      "title": "Why Reservation Is So Polarizing",
+      "short": "Moving past emotional slogans to examine what reservation was actually designed to solve.",
+      "keyPoints": [
+        "Most debates confuse economic poverty with social representation.",
+        "Understanding history is essential before judging modern policy."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "reality-of-reservation",
+      "flowTitle": "Reality Of Reservation",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 2,
+      "nodeId": "res-02-meaning",
+      "category": "02 • Core Purpose",
+      "timestamp": "03:00",
+      "title": "Representation, Not Poverty Alleviation",
+      "short": "Reservation was created to ensure marginalized groups have a voice in power—not as a welfare check.",
+      "keyPoints": [
+        "Poverty schemes (scholarships, ration) target income; reservation targets social exclusion.",
+        "Representation prevents power from concentrating in a few historically privileged groups."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "reality-of-reservation",
+      "flowTitle": "Reality Of Reservation",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 3,
+      "nodeId": "res-03-caste",
+      "category": "03 • Historical Context",
+      "timestamp": "07:00",
+      "title": "The Caste System & Historical Exclusion",
+      "short": "Centuries of denied education, land ownership, and dignity created massive generational head starts.",
+      "keyPoints": [
+        "Generational access to education and networks compounds wealth and status.",
+        "Equality of opportunity requires leveling an uneven playing field."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "reality-of-reservation",
+      "flowTitle": "Reality Of Reservation",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 4,
+      "nodeId": "res-04-reformers",
+      "category": "04 • Visionaries",
+      "timestamp": "12:00",
+      "title": "Ambedkar, Jyotirao Phule & Periyar",
+      "short": "How social reformers fought for universal education, human dignity, and the Poona Pact.",
+      "keyPoints": [
+        "Shahu Maharaj of Kolhapur introduced one of the earliest reservations in 1902.",
+        "Dr. Ambedkar embedded social justice directly into India's Constitution."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "reality-of-reservation",
+      "flowTitle": "Reality Of Reservation",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 5,
+      "nodeId": "res-05-articles",
+      "category": "05 • Constitution",
+      "timestamp": "17:00",
+      "title": "Articles 15 & 16: Substantive Equality",
+      "short": "How the Constitution balances equal treatment with special provisions for backward classes.",
+      "keyPoints": [
+        "Later expanded via the Mandal Commission (27% OBC) and 103rd Amendment (10% EWS).",
+        "Supreme Court capped general vertical reservations at 50% in Indira Sawhney (1992)."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "reality-of-reservation",
+      "flowTitle": "Reality Of Reservation",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 6,
+      "nodeId": "res-06-forward",
+      "category": "06 • Critical Analysis",
+      "timestamp": "23:00",
+      "title": "Merit, Politics & The Path Forward",
+      "short": "Fixing school quality, ending vote-bank politics, and ensuring benefits reach the truly marginalized.",
+      "keyPoints": [
+        "Political parties often expand quotas for votes instead of creating jobs.",
+        "Quality K-12 education and true fraternity are the ultimate long-term solution."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "why-is-iran-at-war",
+      "flowTitle": "Why Is Iran at War?",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 1,
+      "nodeId": "ir-01-oil",
+      "category": "01 • Oil Roots",
+      "timestamp": "00:00",
+      "title": "Foreign Control of Iranian Oil",
+      "short": "Britain controlled Iran's oil wealth via the Anglo-Iranian Oil Company—sparking nationalist backlash.",
+      "keyPoints": [
+        "Anglo-Iranian Oil Company (later BP) dominated Iran's economy.",
+        "Public anger over foreign exploitation united Iranian nationalists."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "why-is-iran-at-war",
+      "flowTitle": "Why Is Iran at War?",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 2,
+      "nodeId": "ir-02-1953",
+      "category": "02 • 1953 Coup",
+      "timestamp": "04:30",
+      "title": "Mossadegh & Operation Ajax (1953)",
+      "short": "PM Mohammad Mossadegh nationalized oil in 1951—and was overthrown in a US/UK-backed coup.",
+      "keyPoints": [
+        "1953 coup shattered Iranian trust in Western democracy.",
+        "Planted the seeds of deep anti-American resentment."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "why-is-iran-at-war",
+      "flowTitle": "Why Is Iran at War?",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 3,
+      "nodeId": "ir-03-shah",
+      "category": "03 • Cold War Irony",
+      "timestamp": "09:30",
+      "title": "The Shah & US 'Atoms for Peace'",
+      "short": "Ironically, the US itself helped start Iran's nuclear program in the 1950s under the pro-US Shah.",
+      "keyPoints": [
+        "The Shah modernized cities but ruled with brutal secret police (SAVAK).",
+        "US-supplied nuclear foundations later became Iran's modern nuclear infrastructure."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "why-is-iran-at-war",
+      "flowTitle": "Why Is Iran at War?",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 4,
+      "nodeId": "ir-04-1979",
+      "category": "04 • Turning Point",
+      "timestamp": "14:30",
+      "title": "The 1979 Islamic Revolution",
+      "short": "Ayatollah Khomeini overthrew the Shah, ending US influence and turning Iran into a rival state.",
+      "keyPoints": [
+        "Flipped Iran overnight from America's closest Gulf ally to its fiercest adversary.",
+        "US pivoted strongly toward Saudi Arabia and petrodollar security."
+      ],
+      "keywords": "oil saudi dollar currency"
+    },
+    {
+      "flowId": "why-is-iran-at-war",
+      "flowTitle": "Why Is Iran at War?",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 5,
+      "nodeId": "ir-05-proxies",
+      "category": "05 • Regional Strategy",
+      "timestamp": "20:00",
+      "title": "Sanctions, Nuclear Leverage & Proxies",
+      "short": "Crippled by sanctions, Iran built the 'Axis of Resistance' (Hezbollah, Houthis, Hamas) and drones.",
+      "keyPoints": [
+        "Proxies allow Iran to project power beyond its borders without direct conventional war.",
+        "The 2015 nuclear deal (JCPOA) briefly eased tensions before collapsing in 2018."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "why-is-iran-at-war",
+      "flowTitle": "Why Is Iran at War?",
+      "creator": "Nitish Rajput",
+      "badge": "Nitish Rajput",
+      "topicGroup": "Geopolitics & Society",
+      "step": 6,
+      "nodeId": "ir-06-modern",
+      "category": "06 • Present Day",
+      "timestamp": "25:00",
+      "title": "Direct Strikes & Middle East Flashpoint",
+      "short": "Shadow wars have turned into direct missile/drone exchanges—threatening global oil & trade.",
+      "keyPoints": [
+        "20% of global oil transits through the Strait of Hormuz.",
+        "Every escalation carries immediate economic ripple effects for India and the world."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "master-procrastinator",
+      "flowTitle": "Inside the Mind of a Master Procrastinator",
+      "creator": "Tim Urban • TED",
+      "badge": "TED",
+      "topicGroup": "Focus & Skills",
+      "step": 1,
+      "nodeId": "mp-01-college",
+      "category": "01 • Intro",
+      "timestamp": "00:00",
+      "title": "The 90-Page Thesis in 72 Hours",
+      "short": "How Tim turned a year-long college thesis into a frantic 3-day all-nighter.",
+      "keyPoints": [
+        "Procrastinators know what they *should* do, yet still delay until crisis hits.",
+        "This pattern led him to write about procrastination on Wait But Why."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "master-procrastinator",
+      "flowTitle": "Inside the Mind of a Master Procrastinator",
+      "creator": "Tim Urban • TED",
+      "badge": "TED",
+      "topicGroup": "Focus & Skills",
+      "step": 2,
+      "nodeId": "mp-02-monkey",
+      "category": "02 • Brain Model",
+      "timestamp": "03:38",
+      "title": "The Instant Gratification Monkey",
+      "short": "Unlike the Rational Decision-Maker, the Monkey only cares about two things: Easy and Fun.",
+      "keyPoints": [
+        "Rational Decision-Maker thinks long-term; the Monkey lives purely in the present.",
+        "Hard, important work sits outside the Monkey's 'Easy & Fun' zone."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "master-procrastinator",
+      "flowTitle": "Inside the Mind of a Master Procrastinator",
+      "creator": "Tim Urban • TED",
+      "badge": "TED",
+      "topicGroup": "Focus & Skills",
+      "step": 3,
+      "nodeId": "mp-03-playground",
+      "category": "03 • Emotional Cost",
+      "timestamp": "05:46",
+      "title": "The Dark Playground",
+      "short": "Leisure time when you *should* be working—filled with guilt, dread, and zero real joy.",
+      "keyPoints": [
+        "Procrastination doesn't even feel relaxing—it's stressful unearned leisure.",
+        "Finishing work first turns the exact same rest into guilt-free enjoyment."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "master-procrastinator",
+      "flowTitle": "Inside the Mind of a Master Procrastinator",
+      "creator": "Tim Urban • TED",
+      "badge": "TED",
+      "topicGroup": "Focus & Skills",
+      "step": 4,
+      "nodeId": "mp-04-panic",
+      "category": "04 • Deadline Rescue",
+      "timestamp": "06:26",
+      "title": "The Panic Monster",
+      "short": "The one creature the Monkey is terrified of—waking up only when a hard deadline looms.",
+      "keyPoints": [
+        "Deadlines create artificial urgency that temporarily defeats the Monkey.",
+        "Even for this TED talk, Tim's Panic Monster had to rescue him."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "master-procrastinator",
+      "flowTitle": "Inside the Mind of a Master Procrastinator",
+      "creator": "Tim Urban • TED",
+      "badge": "TED",
+      "topicGroup": "Focus & Skills",
+      "step": 5,
+      "nodeId": "mp-05-nodeadline",
+      "category": "05 • Wake-Up Call",
+      "timestamp": "10:03",
+      "title": "No Deadlines & The 90-Year Life Calendar",
+      "short": "Health, relationships, and side projects have NO deadlines—so the Panic Monster never wakes up.",
+      "keyPoints": [
+        "Create self-imposed deadlines and accountability for non-deadline life goals.",
+        "Look at your Life Calendar—we are all procrastinating on something vital."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "not-take-things-personally",
+      "flowTitle": "How Not to Take Things Personally?",
+      "creator": "Frederik Imbo • TEDxMechelen",
+      "badge": "TEDx",
+      "topicGroup": "Focus & Skills",
+      "step": 1,
+      "nodeId": "ntp-01-intro",
+      "category": "01 • Intro",
+      "timestamp": "00:00",
+      "title": "Becoming a Referee to Train Composure",
+      "short": "Why Frederik became a football referee—not for the €25 pay, but to practice not taking abuse personally.",
+      "keyPoints": [
+        "Taking things personally drains your energy and ruins your mood.",
+        "Emotional composure is a skill you can train in everyday situations."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "not-take-things-personally",
+      "flowTitle": "How Not to Take Things Personally?",
+      "creator": "Frederik Imbo • TEDxMechelen",
+      "badge": "TEDx",
+      "topicGroup": "Focus & Skills",
+      "step": 2,
+      "nodeId": "ntp-02-scapegoat",
+      "category": "02 • Everyday Triggers",
+      "timestamp": "01:30",
+      "title": "The Scapegoat & Traffic Reality",
+      "short": "From football fields to someone cutting you off in traffic—we instantly turn events into personal attacks.",
+      "keyPoints": [
+        "Notice how quickly you hand control of your mood to strangers.",
+        "Most reactions happen automatically before we pause to think."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "not-take-things-personally",
+      "flowTitle": "How Not to Take Things Personally?",
+      "creator": "Frederik Imbo • TEDxMechelen",
+      "badge": "TEDx",
+      "topicGroup": "Focus & Skills",
+      "step": 3,
+      "nodeId": "ntp-03-ego",
+      "category": "03 • Root Cause",
+      "timestamp": "03:30",
+      "title": "The Role of the Ego",
+      "short": "Hurt feelings usually come from your ego demanding to be right, respected, and free from criticism.",
+      "keyPoints": [
+        "Offense is almost always the ego defending its fragile image.",
+        "Pause and ask: 'Is my ego driving this reaction right now?'"
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "not-take-things-personally",
+      "flowTitle": "How Not to Take Things Personally?",
+      "creator": "Frederik Imbo • TEDxMechelen",
+      "badge": "TEDx",
+      "topicGroup": "Focus & Skills",
+      "step": 4,
+      "nodeId": "ntp-04-notme",
+      "category": "04 • Coin Side 1",
+      "timestamp": "06:00",
+      "title": "Strategy 1: \"It's Not About Me\"",
+      "short": "90% of the time, someone's anger is a reflection of their own stress, fear, or bad day—not you.",
+      "keyPoints": [
+        "Remind yourself: 'This is about their state of mind, not my worth.'",
+        "Respond with curiosity or calm neutrality instead of matching their anger."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "not-take-things-personally",
+      "flowTitle": "How Not to Take Things Personally?",
+      "creator": "Frederik Imbo • TEDxMechelen",
+      "badge": "TEDx",
+      "topicGroup": "Focus & Skills",
+      "step": 5,
+      "nodeId": "ntp-05-isme",
+      "category": "05 • Coin Side 2",
+      "timestamp": "07:45",
+      "title": "Strategy 2: \"It Is About Me\"",
+      "short": "If a comment still stings, flip the coin: look inward at your own insecurity with self-empathy.",
+      "keyPoints": [
+        "Strong emotional triggers are mirrors showing where you need self-compassion.",
+        "Own your trigger honestly instead of blaming the messenger."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "not-take-things-personally",
+      "flowTitle": "How Not to Take Things Personally?",
+      "creator": "Frederik Imbo • TEDxMechelen",
+      "badge": "TEDx",
+      "topicGroup": "Focus & Skills",
+      "step": 6,
+      "nodeId": "ntp-06-happiness",
+      "category": "06 • Conclusion",
+      "timestamp": "09:30",
+      "title": "Choose Happiness Over Being Right",
+      "short": "Letting go of the need to win every argument frees your energy for connection and peace.",
+      "keyPoints": [
+        "Ask yourself: 'Do I want to be right, or do I want to be happy?'",
+        "Vulnerability and empathy disarm conflict faster than defensiveness."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sleep-is-your-superpower",
+      "flowTitle": "Sleep Is Your Superpower",
+      "creator": "Dr. Matt Walker • TED",
+      "badge": "TED",
+      "topicGroup": "Health & Sleep",
+      "step": 1,
+      "nodeId": "sw-01-intro",
+      "category": "01 • Intro",
+      "timestamp": "00:00",
+      "title": "Sleep & Reproductive / Physical Health",
+      "short": "Men sleeping 4–5 hours a night have the testosterone levels of someone 10 years older.",
+      "keyPoints": [
+        "Short sleep ages male testosterone profiles by roughly a decade.",
+        "Every major physiological system degrades without sufficient sleep."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sleep-is-your-superpower",
+      "flowTitle": "Sleep Is Your Superpower",
+      "creator": "Dr. Matt Walker • TED",
+      "badge": "TED",
+      "topicGroup": "Health & Sleep",
+      "step": 2,
+      "nodeId": "sw-02-memory",
+      "category": "02 • Brain & Memory",
+      "timestamp": "01:01",
+      "title": "Sleep Hits the 'Save Button' on Memory",
+      "short": "You need sleep *before* learning (like a dry sponge) and *after* learning (to lock memories in).",
+      "keyPoints": [
+        "Pulling an all-nighter causes a 40% drop in learning capacity.",
+        "Deep sleep spindles move memories into long-term cortical storage."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sleep-is-your-superpower",
+      "flowTitle": "Sleep Is Your Superpower",
+      "creator": "Dr. Matt Walker • TED",
+      "badge": "TED",
+      "topicGroup": "Health & Sleep",
+      "step": 3,
+      "nodeId": "sw-03-dst",
+      "category": "03 • Global Experiment",
+      "timestamp": "06:30",
+      "title": "Daylight Saving Time & Heart Attacks",
+      "short": "Losing just 1 hour of sleep in spring causes a 24% spike in heart attacks the very next day.",
+      "keyPoints": [
+        "Even a single 1-hour sleep shift measurably impacts cardiovascular risk.",
+        "Traffic accidents and suicide rates show similar sensitivity to sleep loss."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sleep-is-your-superpower",
+      "flowTitle": "Sleep Is Your Superpower",
+      "creator": "Dr. Matt Walker • TED",
+      "badge": "TED",
+      "topicGroup": "Health & Sleep",
+      "step": 4,
+      "nodeId": "sw-04-immune",
+      "category": "04 • Immune & DNA",
+      "timestamp": "08:45",
+      "title": "Natural Killer Cells & Gene Distortion",
+      "short": "One night of 4-hour sleep drops cancer-fighting immune cells by 70% and alters 711 genes.",
+      "keyPoints": [
+        "WHO classifies night-shift work as a probable carcinogen due to circadian disruption.",
+        "Sleep is the foundation of immune defense and genetic repair."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "sleep-is-your-superpower",
+      "flowTitle": "Sleep Is Your Superpower",
+      "creator": "Dr. Matt Walker • TED",
+      "badge": "TED",
+      "topicGroup": "Health & Sleep",
+      "step": 5,
+      "nodeId": "sw-05-tips",
+      "category": "05 • Action Plan",
+      "timestamp": "14:00",
+      "title": "Two Core Tips: Regularity & Cool Room",
+      "short": "Go to bed and wake up at the exact same time daily, and keep your bedroom cool (~65°F / 18°C).",
+      "keyPoints": [
+        "Regularity is king: keep the same wake-up time 7 days a week.",
+        "Sleep is your superpower—protect 7–9 hours every night."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "start-with-why",
+      "flowTitle": "How Great Leaders Inspire Action (Start With Why)",
+      "creator": "Simon Sinek • TED",
+      "badge": "TED",
+      "topicGroup": "Business & Wealth",
+      "step": 1,
+      "nodeId": "sww-01-intro",
+      "category": "01 • Premise",
+      "timestamp": "00:00",
+      "title": "Why Some Leaders Inspire & Others Don't",
+      "short": "Apple, the Wright Brothers, and MLK all succeeded despite having the same resources as competitors.",
+      "keyPoints": [
+        "Great leadership isn't about bigger budgets or better resumes.",
+        "Every inspiring organization shares a clear, consistent communication pattern."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "start-with-why",
+      "flowTitle": "How Great Leaders Inspire Action (Start With Why)",
+      "creator": "Simon Sinek • TED",
+      "badge": "TED",
+      "topicGroup": "Business & Wealth",
+      "step": 2,
+      "nodeId": "sww-02-circle",
+      "category": "02 • Framework",
+      "timestamp": "02:30",
+      "title": "The Golden Circle: Why → How → What",
+      "short": "Average companies communicate outside-in (What → Why); great leaders communicate inside-out (Why → What).",
+      "keyPoints": [
+        "Start every pitch and mission with your core belief (WHY), then HOW, then WHAT.",
+        "Profit is a result of a clear WHY, never a WHY by itself."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "start-with-why",
+      "flowTitle": "How Great Leaders Inspire Action (Start With Why)",
+      "creator": "Simon Sinek • TED",
+      "badge": "TED",
+      "topicGroup": "Business & Wealth",
+      "step": 3,
+      "nodeId": "sww-03-biology",
+      "category": "03 • Neuroscience",
+      "timestamp": "05:00",
+      "title": "Neocortex (What) vs. Limbic Brain (Why)",
+      "short": "The neocortex processes facts and language, while the limbic brain drives trust, loyalty, and gut decisions.",
+      "keyPoints": [
+        "Facts alone rarely persuade people to act or stay loyal.",
+        "Communicating WHY speaks directly to the decision-making limbic brain."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "start-with-why",
+      "flowTitle": "How Great Leaders Inspire Action (Start With Why)",
+      "creator": "Simon Sinek • TED",
+      "badge": "TED",
+      "topicGroup": "Business & Wealth",
+      "step": 4,
+      "nodeId": "sww-04-wright",
+      "category": "04 • Case Study",
+      "timestamp": "09:00",
+      "title": "Wright Brothers vs. Samuel Langley",
+      "short": "Langley had $50,000, Harvard ties, and press; the Wrights had a bicycle shop—and a burning belief.",
+      "keyPoints": [
+        "Hire people who believe what you believe, not people who just want a paycheck.",
+        "Law of Diffusion of Innovation: early adopters follow your WHY."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "start-with-why",
+      "flowTitle": "How Great Leaders Inspire Action (Start With Why)",
+      "creator": "Simon Sinek • TED",
+      "badge": "TED",
+      "topicGroup": "Business & Wealth",
+      "step": 5,
+      "nodeId": "sww-05-mlk",
+      "category": "05 • Movements",
+      "timestamp": "13:00",
+      "title": "Apple & MLK: 'I Have a Dream'",
+      "short": "Martin Luther King Jr. gave the 'I Have a Dream' speech—not the 'I Have a Plan' speech.",
+      "keyPoints": [
+        "Great leaders inspire followers to act for their own shared purpose.",
+        "Apple can sell phones, watches, and computers because its WHY is challenging the status quo."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "controlling-your-dopamine",
+      "flowTitle": "Controlling Your Dopamine For Motivation, Focus & Satisfaction",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 1,
+      "nodeId": "cyd-01-intro",
+      "category": "01 • Core Mechanism",
+      "timestamp": "00:00",
+      "title": "Dopamine: Molecule of Drive & Craving",
+      "short": "Dopamine isn't just about pleasure—it controls motivation, energy, focus, and time perception.",
+      "keyPoints": [
+        "Baseline dopamine sets your daily floor for energy and motivation.",
+        "Dopamine rises in anticipation of rewards and during purposeful effort."
+      ],
+      "keywords": "motivation focus reward addiction"
+    },
+    {
+      "flowId": "controlling-your-dopamine",
+      "flowTitle": "Controlling Your Dopamine For Motivation, Focus & Satisfaction",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 2,
+      "nodeId": "cyd-02-wavepool",
+      "category": "02 • Pleasure-Pain",
+      "timestamp": "24:00",
+      "title": "The Wave Pool & Pleasure-Pain Balance",
+      "short": "Every high dopamine peak is followed by a dip *below* your previous baseline.",
+      "keyPoints": [
+        "High spikes always trigger a proportional drop below baseline.",
+        "Protect your baseline rather than chasing constant peaks."
+      ],
+      "keywords": "motivation focus reward addiction"
+    },
+    {
+      "flowId": "controlling-your-dopamine",
+      "flowTitle": "Controlling Your Dopamine For Motivation, Focus & Satisfaction",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 3,
+      "nodeId": "cyd-03-stacking",
+      "category": "03 • Burnout Trap",
+      "timestamp": "45:00",
+      "title": "Avoid Dopamine Stacking",
+      "short": "Layering pre-workout + loud music + phone scrolling before every task crashes future drive.",
+      "keyPoints": [
+        "Do some workouts and deep-work sessions with zero music, phone, or stimulants.",
+        "Flip a coin to decide whether to bring extra enhancers (intermittent schedule)."
+      ],
+      "keywords": "motivation focus reward addiction"
+    },
+    {
+      "flowId": "controlling-your-dopamine",
+      "flowTitle": "Controlling Your Dopamine For Motivation, Focus & Satisfaction",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 4,
+      "nodeId": "cyd-04-cold",
+      "category": "04 • Protocol",
+      "timestamp": "1:15:00",
+      "title": "Deliberate Cold Exposure (~250% Rise)",
+      "short": "1–3 minutes in cold water creates a slow, sustained dopamine increase for hours without a crash.",
+      "keyPoints": [
+        "Aim for ~11 minutes total per week across 2–4 sessions.",
+        "Let your body rewarm naturally afterward."
+      ],
+      "keywords": "motivation focus reward addiction"
+    },
+    {
+      "flowId": "controlling-your-dopamine",
+      "flowTitle": "Controlling Your Dopamine For Motivation, Focus & Satisfaction",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 5,
+      "nodeId": "cyd-05-effort",
+      "category": "05 • Mindset Tool",
+      "timestamp": "1:35:00",
+      "title": "Attach Dopamine to Effort Itself",
+      "short": "Don't reward only the finish line—train your brain to release dopamine during the friction.",
+      "keyPoints": [
+        "Skip external rewards after every win; keep satisfaction internal.",
+        "Reframe struggle as the exact signal that growth is happening."
+      ],
+      "keywords": "motivation focus reward addiction"
+    },
+    {
+      "flowId": "controlling-your-dopamine",
+      "flowTitle": "Controlling Your Dopamine For Motivation, Focus & Satisfaction",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 6,
+      "nodeId": "cyd-06-compounds",
+      "category": "06 • Compounds & Reset",
+      "timestamp": "1:55:00",
+      "title": "Caffeine, L-Tyrosine & Sustainable Drive",
+      "short": "Caffeine upregulates D2/D3 receptors; sleep and NSDR restore your baseline long-term.",
+      "keyPoints": [
+        "Behaviors (sleep, sunlight, cold, effort) always come before supplements.",
+        "Use intermittent rewards and avoid evening bright light to protect baseline."
+      ],
+      "keywords": "coffee tea morning drink motivation focus reward addiction"
+    },
+    {
+      "flowId": "david-goggins-inner-strength",
+      "flowTitle": "David Goggins: How to Build Immense Inner Strength",
+      "creator": "David Goggins × Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 1,
+      "nodeId": "dg-01-intro",
+      "category": "01 • Intro",
+      "timestamp": "00:00",
+      "title": "Intro: Beyond Surface Motivation",
+      "short": "Why true inner strength isn't hype—it's forged daily by confronting discomfort head-on.",
+      "keyPoints": [
+        "Motivation is fleeting; calloused discipline is built through repeated friction.",
+        "Willpower is a biological muscle with a real anatomical home in the brain."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "david-goggins-inner-strength",
+      "flowTitle": "David Goggins: How to Build Immense Inner Strength",
+      "creator": "David Goggins × Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 2,
+      "nodeId": "dg-02-adhd",
+      "category": "02 • Learning & ADHD",
+      "timestamp": "07:58",
+      "title": "Learning, Writing & Conqueror's Mindset",
+      "short": "Goggins overcame severe reading/ADHD struggles by rewriting textbooks word-for-word until they stuck.",
+      "keyPoints": [
+        "When traditional methods fail you, invent a harder, more tactile process.",
+        "Friction in studying builds the focus circuits you lack."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "david-goggins-inner-strength",
+      "flowTitle": "David Goggins: How to Build Immense Inner Strength",
+      "creator": "David Goggins × Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 3,
+      "nodeId": "dg-03-stick",
+      "category": "03 • Inner Dialogue",
+      "timestamp": "37:11",
+      "title": "Stick vs. Carrot & 'Stay Hard'",
+      "short": "Using brutal self-honesty rather than fake positivity to silence excuses when everything hurts.",
+      "keyPoints": [
+        "Be brutally honest with yourself about where you're making excuses.",
+        "'Stay Hard' means refusing to negotiate with your weaker impulses."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "david-goggins-inner-strength",
+      "flowTitle": "David Goggins: How to Build Immense Inner Strength",
+      "creator": "David Goggins × Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 4,
+      "nodeId": "dg-04-amcc",
+      "category": "04 • Neuroscience",
+      "timestamp": "46:09",
+      "title": "Willpower & Anterior Mid-Cingulate Cortex",
+      "short": "The aMCC literally grows when you do things you DO NOT want to do—and shrinks when you stay comfortable.",
+      "keyPoints": [
+        "You only build willpower by doing things you genuinely dread.",
+        "Comfort shrinks the aMCC; deliberate friction expands it."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "david-goggins-inner-strength",
+      "flowTitle": "David Goggins: How to Build Immense Inner Strength",
+      "creator": "David Goggins × Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 5,
+      "nodeId": "dg-05-suck",
+      "category": "05 • Friction",
+      "timestamp": "53:23",
+      "title": "Friction, 'The Suck' & No Days Off",
+      "short": "Goggins lost 100+ lbs in under 3 months by embracing daily 'suck' without waiting to feel inspired.",
+      "keyPoints": [
+        "Action creates confidence; waiting for motivation keeps you stuck.",
+        "Don't outsource discipline to external hype."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "david-goggins-inner-strength",
+      "flowTitle": "David Goggins: How to Build Immense Inner Strength",
+      "creator": "David Goggins × Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 6,
+      "nodeId": "dg-06-honesty",
+      "category": "06 • Self-Reflection",
+      "timestamp": "1:26:45",
+      "title": "Stop People-Pleasing & Own Your Stutter",
+      "short": "Real confidence comes from accepting your flaws publicly and having honest conversations.",
+      "keyPoints": [
+        "People-pleasing is fear of rejection disguised as kindness.",
+        "Confidence grows when you stop hiding your scars."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "david-goggins-inner-strength",
+      "flowTitle": "David Goggins: How to Build Immense Inner Strength",
+      "creator": "David Goggins × Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 7,
+      "nodeId": "dg-07-unseen",
+      "category": "07 • Unseen Work",
+      "timestamp": "1:39:06",
+      "title": "Unseen Work & The Medicine Cabinet Analogy",
+      "short": "Real passion isn't found in a weekend workshop—it's built through thousands of unseen hours.",
+      "keyPoints": [
+        "Nobody sees the early-morning reps that build unshakeable self-belief.",
+        "Stop looking for a magic pill; build your own process."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "david-goggins-inner-strength",
+      "flowTitle": "David Goggins: How to Build Immense Inner Strength",
+      "creator": "David Goggins × Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 8,
+      "nodeId": "dg-08-perishable",
+      "category": "08 • Perishable Skill",
+      "timestamp": "1:59:32",
+      "title": "Willpower Is a Perishable Skill",
+      "short": "Past trophies don't protect you today—if you stop testing yourself, your edge dulls fast.",
+      "keyPoints": [
+        "Yesterday's toughness doesn't pay today's rent.",
+        "Keep a daily practice that tests your limits."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "david-goggins-inner-strength",
+      "flowTitle": "David Goggins: How to Build Immense Inner Strength",
+      "creator": "David Goggins × Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 9,
+      "nodeId": "dg-09-fail",
+      "category": "09 • Mastery",
+      "timestamp": "2:15:27",
+      "title": "Failing Properly & Cleaning 'Cupboards'",
+      "short": "Audit every failure without ego and clean out the buried emotional trauma inside your 'cupboards.'",
+      "keyPoints": [
+        "Failing isn't fatal; failing without analyzing why is.",
+        "Confront buried fears so they lose their power over your decisions."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "making-breaking-habits",
+      "flowTitle": "The Science of Making & Breaking Habits",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 1,
+      "nodeId": "mbh-01-intro",
+      "category": "01 • Core Science",
+      "timestamp": "00:00",
+      "title": "Habits, Identity & 18–254 Days",
+      "short": "The '21-day habit rule' is a myth—real habits take anywhere from 18 to 254 days based on friction.",
+      "keyPoints": [
+        "High limbic friction habits require more deliberate effort early on.",
+        "Identity-based habits outlast short-term goal-based habits."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "making-breaking-habits",
+      "flowTitle": "The Science of Making & Breaking Habits",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 2,
+      "nodeId": "mbh-02-phases",
+      "category": "02 • Daily Schedule",
+      "timestamp": "28:00",
+      "title": "The 3-Phase Daily Neurochemical Schedule",
+      "short": "Do high-friction habits in Phase 1 (0–8 hrs after waking) when dopamine & norepinephrine peak.",
+      "keyPoints": [
+        "Schedule your hardest new habit in Phase 1 (morning/early afternoon).",
+        "Consolidation of new neural pathways happens during deep sleep (Phase 3)."
+      ],
+      "keywords": "motivation focus reward addiction"
+    },
+    {
+      "flowId": "making-breaking-habits",
+      "flowTitle": "The Science of Making & Breaking Habits",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 3,
+      "nodeId": "mbh-03-bracketing",
+      "category": "03 • Basal Ganglia",
+      "timestamp": "55:00",
+      "title": "Task Bracketing & Procedural Memory",
+      "short": "Mentally rehearse the exact steps *before* and *after* a habit to lock it into the basal ganglia.",
+      "keyPoints": [
+        "Visualize the sequence from start to finish before executing.",
+        "Reward prediction error: positive feelings after completing lock in the circuit."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "making-breaking-habits",
+      "flowTitle": "The Science of Making & Breaking Habits",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Focus & Skills",
+      "step": 4,
+      "nodeId": "mbh-04-break",
+      "category": "04 • Breaking Habits",
+      "timestamp": "1:20:00",
+      "title": "The Post-Execution Replacement Trick",
+      "short": "Right *after* you catch yourself doing a bad habit, immediately perform a positive replacement.",
+      "keyPoints": [
+        "Interrupt the loop *immediately after* the bad habit occurs.",
+        "Pair a new positive behavior right onto the tail of the old urge."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "science-of-muscle-growth",
+      "flowTitle": "Science of Muscle Growth, Strength & Muscular Recovery",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Health & Sleep",
+      "step": 1,
+      "nodeId": "smg-01-intro",
+      "category": "01 • Overview",
+      "timestamp": "00:00",
+      "title": "Muscle Is a Slave to the Nervous System",
+      "short": "Hypertrophy and strength start in your brain's motor neurons—not just inside the muscle belly.",
+      "keyPoints": [
+        "Focus on intentionally contracting the target muscle (mind-muscle connection).",
+        "Henneman's Size Principle: heavy loads or near-failure reps recruit all motor units."
+      ],
+      "keywords": "build body muscle workout strength"
+    },
+    {
+      "flowId": "science-of-muscle-growth",
+      "flowTitle": "Science of Muscle Growth, Strength & Muscular Recovery",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Health & Sleep",
+      "step": 2,
+      "nodeId": "smg-02-atp",
+      "category": "02 • Metabolism",
+      "timestamp": "20:00",
+      "title": "ATP & Lactate: Fuel, Buffer & Hormone",
+      "short": "The 'burn' isn't lactic acid waste—lactate actually buffers acid, fuels the brain/heart, and boosts growth.",
+      "keyPoints": [
+        "Feeling the 'burn' triggers beneficial metabolic and hormonal signaling.",
+        "Exercise directly upgrades brain health via lactate signaling."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "science-of-muscle-growth",
+      "flowTitle": "Science of Muscle Growth, Strength & Muscular Recovery",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Health & Sleep",
+      "step": 3,
+      "nodeId": "smg-03-sets",
+      "category": "03 • Hypertrophy",
+      "timestamp": "48:00",
+      "title": "10–20 Weekly Sets & Rep Ranges (30–80% 1RM)",
+      "short": "Muscle grows across 5 to 30 reps per set as long as you train close to failure with 10–20 sets/week.",
+      "keyPoints": [
+        "Hypertrophy: 10–20 working sets per muscle per week near failure.",
+        "Strength: heavier loads (3–5 reps), longer rest, avoid training to total failure every set."
+      ],
+      "keywords": "build body muscle workout strength"
+    },
+    {
+      "flowId": "science-of-muscle-growth",
+      "flowTitle": "Science of Muscle Growth, Strength & Muscular Recovery",
+      "creator": "Dr. Andrew Huberman • Huberman Lab",
+      "badge": "Huberman Lab",
+      "topicGroup": "Health & Sleep",
+      "step": 4,
+      "nodeId": "smg-04-recovery",
+      "category": "04 • Recovery Rules",
+      "timestamp": "1:25:00",
+      "title": "Cold Plunge Timing, NSAIDs & Grip Test",
+      "short": "Skip ice baths and ibuprofen right after lifting—they blunt the inflammation needed for growth.",
+      "keyPoints": [
+        "Wait at least 4 hours after hypertrophy lifting before cold plunging.",
+        "Test morning grip strength or resting heart rate to avoid overtraining."
+      ],
+      "keywords": "build body muscle workout strength"
+    },
+    {
+      "flowId": "indian-geography-oneshot",
+      "flowTitle": "Complete Indian Geography in 1 Shot (UPSC NCERT)",
+      "creator": "PW OnlyIAS English",
+      "badge": "📚 Study Mode",
+      "topicGroup": "Education & UPSC",
+      "step": 1,
+      "nodeId": "geo-01",
+      "category": "Course Roadmap",
+      "timestamp": "00:00",
+      "title": "Introduction & Exam Roadmap",
+      "short": "Overview of the NCERT-based Indian Physical Geography one-shot course, study strategy, and UPSC exam roadmap.",
+      "keyPoints": [
+        "Understand the difference between short-term weather and broader geographical concepts previewed in the intro",
+        "Prepare a dedicated notebook to replicate the speaker's handwritten notes and hand-drawn maps",
+        "Practice drawing river, mountain, peak, and regional maps for Mains answer enrichment",
+        "Use the simplified English explanations of complex topics like climatology and jet streams for answer writing",
+        "Review the roadmap transitioning into the first NCERT chapter: India: Location"
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "indian-geography-oneshot",
+      "flowTitle": "Complete Indian Geography in 1 Shot (UPSC NCERT)",
+      "creator": "PW OnlyIAS English",
+      "badge": "📚 Study Mode",
+      "topicGroup": "Education & UPSC",
+      "step": 2,
+      "nodeId": "geo-02",
+      "category": "Location & Borders",
+      "timestamp": "05:20",
+      "title": "India: Location, Extent & Neighbours",
+      "short": "India's global position, latitudinal-longitudinal extent, updated coastline, neighbours, and key border disputes.",
+      "keyPoints": [
+        "Memorize India's exact extremes: 68°7'E to 97°25'E and 37°6'N (Tash Quran) to 8°4'N (mainland) / 6°45'N (Indira Point)",
+        "Update coastline notes with the Government of India figure of 11,098.81 km and the descending state/UT order",
+        "Revise the 5 states crossed by IST (82°30'E) and 8 states plus capital positions along the Tropic of Cancer",
+        "Differentiate the 5-country geographic Indian subcontinent (Class 11 NCERT) from broader cultural definitions",
+        "Map and distinguish Radcliffe Line, IB, LOC, AGPL, LAC, McMahon Line, Kalapani, Sir Creek, and Katchatheevu"
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "indian-geography-oneshot",
+      "flowTitle": "Complete Indian Geography in 1 Shot (UPSC NCERT)",
+      "creator": "PW OnlyIAS English",
+      "badge": "📚 Study Mode",
+      "topicGroup": "Education & UPSC",
+      "step": 3,
+      "nodeId": "geo-03",
+      "category": "Physiography",
+      "timestamp": "59:38",
+      "title": "Structure & Physiography of India",
+      "short": "Geological framework and detailed physiography of India's mountains, plains, desert, plateaus, coasts, and islands.",
+      "keyPoints": [
+        "Explain the NCERT statement 'physiography is an outcome of structure, process, and stage' with examples",
+        "Trace Himalayan ranges north to south (Karakoram to Shivalik) with key passes, peaks, regional names, and Duns",
+        "Separate Purvanchal hills from the Meghalaya Plateau (Garo, Khasi, Jaintia, Mikir) which structurally belongs to the Deccan Plateau",
+        "Contrast Northern Plains regional divisions (Punjab doabs, Ganga, Brahmaputra) with physical belts (Bhabar, Terai, Bhangar, Khadar)",
+        "Compare Central Highlands, Chotanagpur, Deccan divisions, Western vs Eastern Ghats, and coastal plains",
+        "Memorize Andaman–Nicobar peaks (SDKT), Lakshadweep islands, and 8°, 9°, 10°, and 11° channels"
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "indian-geography-oneshot",
+      "flowTitle": "Complete Indian Geography in 1 Shot (UPSC NCERT)",
+      "creator": "PW OnlyIAS English",
+      "badge": "📚 Study Mode",
+      "topicGroup": "Education & UPSC",
+      "step": 4,
+      "nodeId": "geo-04",
+      "category": "Drainage Concepts",
+      "timestamp": "02:21:37",
+      "title": "Drainage System & Patterns",
+      "short": "Foundational drainage concepts, basin classifications, and discordant vs. concordant drainage patterns in India.",
+      "keyPoints": [
+        "Distinguish drainage, drainage system, catchment area, river basin, watershed, and watershed divide as per NCERT convention.",
+        "Memorize the 113 river basins by catchment area: 14 major (>=20,000 sq km, 85% runoff), 44 medium (2,000-20,000 sq km, 7%), and 55 minor (<2,000 sq km, 8%).",
+        "Compare Bay of Bengal drainage (77% by number, 90% by water volume) with Arabian Sea drainage (23% by number, 10% by water volume).",
+        "Differentiate discordant patterns (antecedent and superimposed) from concordant patterns (consequent and subsequent).",
+        "Match the six geometric drainage patterns (dendritic, trellis, radial, parallel, annular, rectangular) with their exact river examples."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "indian-geography-oneshot",
+      "flowTitle": "Complete Indian Geography in 1 Shot (UPSC NCERT)",
+      "creator": "PW OnlyIAS English",
+      "badge": "📚 Study Mode",
+      "topicGroup": "Education & UPSC",
+      "step": 5,
+      "nodeId": "geo-05",
+      "category": "River Systems",
+      "timestamp": "03:01:43",
+      "title": "Indus & Brahmaputra + Tributary Rules",
+      "short": "Right/left bank tributary rules and complete course-and-tributary mapping of the Indus and Brahmaputra systems.",
+      "keyPoints": [
+        "Determine right bank vs. left bank tributaries strictly by orienting along the main river's direction of flow.",
+        "Recall Indus metrics (11,65,000 sq km total basin / 3,21,289 sq km in India; 2,880 km total / 1,114 km in India), Bokhar Chu origin, Singi Khamban name, and Ladakh-Zaskar corridor.",
+        "Master the five major Indus tributaries' origins, Sanskrit names, passes, and confluences: Jhelum (Vitasta), Chenab (Askini), Ravi (Parushni/Iravati), Beas (Vipasha/Argikiya), and Satluj (Langchen Khambab).",
+        "Trace Brahmaputra's name sequence: Yarlung Tsangpo (Tibet) -> Siang/Dihang (entering India) -> Brahmaputra (after Lohit and Dibang merge).",
+        "Track Bangladesh confluences: Brahmaputra + Teesta = Jamuna (at Chilmari); Jamuna + Ganga = Padma (at Goalundo); Padma + Barak = Meghna (at Chandpur)."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "indian-geography-oneshot",
+      "flowTitle": "Complete Indian Geography in 1 Shot (UPSC NCERT)",
+      "creator": "PW OnlyIAS English",
+      "badge": "📚 Study Mode",
+      "topicGroup": "Education & UPSC",
+      "step": 6,
+      "nodeId": "geo-06",
+      "category": "Ganga & Peninsular",
+      "timestamp": "03:41:42",
+      "title": "Panch Prayag, Ganga & Peninsular Rivers",
+      "short": "Uttarakhand's Panch Prayag, Ganga's full tributary network, Peninsular rivers, and Himalayan-Peninsular differences.",
+      "keyPoints": [
+        "Recall all five Panch Prayag confluences along Alaknanda in sequence: Vishnu, Nand, Karn, Rudra, and Devprayag.",
+        "Map Ganga's left bank tributaries west-to-east: Ramganga, Gomti, Ghaghara (Karnali + Sharda), Gandak, Kosi, and Mahananda.",
+        "Trace Ganga's right bank system: Yamuna (Tons, Chambal + Banas/Khari/Shipra/Gambhir/Kali Sindh/Parbati, Sindh, Betwa, Ken, Hindon), Son (Johilla, Gopad, Rihand), and Damodar (Barakar).",
+        "Distinguish west-flowing Peninsular rivers (Narmada, Tapi, Luni, Sabarmati, Mahi) from major east-flowing systems (Mahanadi, Godavari, Krishna, Kaveri) and their tributaries.",
+        "Contrast Himalayan vs. Peninsular rivers across origin, perennial vs. seasonal flow, antecedent/dendritic vs. superimposed/trellis drainage, length, catchment, and age."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "indian-geography-oneshot",
+      "flowTitle": "Complete Indian Geography in 1 Shot (UPSC NCERT)",
+      "creator": "PW OnlyIAS English",
+      "badge": "📚 Study Mode",
+      "topicGroup": "Education & UPSC",
+      "step": 7,
+      "nodeId": "geo-07",
+      "category": "Climate Basics",
+      "timestamp": "04:13:01",
+      "title": "Indian Climate Factors, ITCZ & Monsoon",
+      "short": "Differentiates weather and climate, covers India's six climate factors, ITCZ, jet streams, and early monsoon theories.",
+      "keyPoints": [
+        "Distinguish weather (short-term, local, meteorology) from climate (30+ years average, regional/global, climatology).",
+        "Recall examples for all six climate-determining factors of India (Western Ghats, Mawsynram funneling, Shimla vs Amritsar, Mount Abu at 1722 m, Mumbai vs Delhi, Kanyakumari vs Delhi, Himalayas).",
+        "Explain why the ITCZ is a shifting cluster of low-pressure cells where NE and SE trade winds converge rather than a continuous belt.",
+        "Differentiate permanent jet streams (Subtropical Westerly, Polar) from temporary jet streams (Tropical Easterly, Somali).",
+        "Understand why Halley's thermal theory is incomplete and identify the two NCERT markers for monsoon onset."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "indian-geography-oneshot",
+      "flowTitle": "Complete Indian Geography in 1 Shot (UPSC NCERT)",
+      "creator": "PW OnlyIAS English",
+      "badge": "📚 Study Mode",
+      "topicGroup": "Education & UPSC",
+      "step": 8,
+      "nodeId": "geo-08",
+      "category": "Monsoon & Koppen",
+      "timestamp": "05:02:16",
+      "title": "Jet Streams, Seasons, Rainfall & Koppen",
+      "short": "Explains jet streams, IOD, El Nino, Indian seasons, local storms, monsoon branches, rainfall, and Koppen classification.",
+      "keyPoints": [
+        "Trace how Tibetan Low, Mascarene High, TEJ, low-level Somali Jet Stream, and northward shift of TWJS strengthen or trigger the monsoon.",
+        "Contrast positive Indian Ocean Dipole conditions with El Nino's Pacific warming impact, noting scientific exceptions exist.",
+        "Identify cold-weather rain exceptions (Mediterranean temperate cyclones, Tamil Nadu, Arunachal/Assam) and pre-monsoon storms (Mango, Blossom, Kalbaisakhi/Bardoli Chheerha).",
+        "Distinguish the 3 Arabian Sea branches and 3 Bay of Bengal branches of the Southwest Monsoon and explain retreating monsoon delta cyclones.",
+        "Memorize India's 4 rainfall zones, 6 traditional seasons, and Koppen's Indian letter codes (BWhw, BShw, Amw, As, Aw, Cwg, E, Dfc)."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "indian-geography-oneshot",
+      "flowTitle": "Complete Indian Geography in 1 Shot (UPSC NCERT)",
+      "creator": "PW OnlyIAS English",
+      "badge": "📚 Study Mode",
+      "topicGroup": "Education & UPSC",
+      "step": 9,
+      "nodeId": "geo-09",
+      "category": "Vegetation",
+      "timestamp": "05:37:10",
+      "title": "Natural Vegetation, Forests & Wetlands",
+      "short": "Covers forest area vs. cover, India's five major natural vegetation types, wetlands, mangroves, and medicinal plants.",
+      "keyPoints": [
+        "Differentiate Forest Area (government-declared revenue land, even with zero trees) from Forest Cover (>1 hectare area with >10% canopy density).",
+        "Match rainfall thresholds and key species across Evergreen (>200 cm, >22°C), Moist Deciduous (100–200 cm), Dry Deciduous (70–100 cm, parkland), and Thorn (<50 cm, scrub/tussocky grass).",
+        "Trace Northern Montane altitudinal zones (1,000–2,000 m wet temperate; 2,000–3,000 m temperate coniferous; 3,000–4,000 m alpine; tundra) and Southern Montane ranges.",
+        "Recall all 8 NCERT wetland groups and mangrove statistics (6,740 sq km, 7% of global cover across major deltas).",
+        "Memorize the 7 NCERT medicinal plants and note which species is found only in India (Sarpagandha)."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "indian-geography-oneshot",
+      "flowTitle": "Complete Indian Geography in 1 Shot (UPSC NCERT)",
+      "creator": "PW OnlyIAS English",
+      "badge": "📚 Study Mode",
+      "topicGroup": "Education & UPSC",
+      "step": 10,
+      "nodeId": "geo-10",
+      "category": "Conservation",
+      "timestamp": "06:13:43",
+      "title": "Forest Policies, WPA 1972 & Biosphere Reserves",
+      "short": "India's 1952 & 1988 Forest Policies, social forestry types, Wildlife Protection Act 1972, and biosphere reserve zonation.",
+      "keyPoints": [
+        "Distinguish Forest Area (revenue-demarcated land, even treeless) from Forest Cover (>1 ha area with ≥10% canopy density).",
+        "Compare National Forest Policy 1952 (first 33% forest-cover target) vs. 1988 (JFM, 60% hills / 20% plains, compensatory afforestation, industrial plantations, tribal welfare).",
+        "Classify Social Forestry into Urban (public and private lands), Rural (Agroforestry + Community Forestry), and Farm Forestry.",
+        "Recall Wildlife Protection Act 1972 objectives (endangered species + legal support to national parks, sanctuaries, closed areas) and the 1991 amendment (stringent punishment + specified plants).",
+        "Differentiate Biosphere Reserve zones—Core (no human interference), Buffer (middle zone, limited research/tourism/grazing), and Transition (outermost zone of cooperation)—and match reserves to states."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "indian-geography-oneshot",
+      "flowTitle": "Complete Indian Geography in 1 Shot (UPSC NCERT)",
+      "creator": "PW OnlyIAS English",
+      "badge": "📚 Study Mode",
+      "topicGroup": "Education & UPSC",
+      "step": 11,
+      "nodeId": "geo-11",
+      "category": "Soils & Erosion",
+      "timestamp": "06:30:28",
+      "title": "Soils of India: Horizons, Types & Erosion",
+      "short": "Soil profile horizons, texture classes, 8 major Indian soil types with minerals, and soil degradation vs. erosion.",
+      "keyPoints": [
+        "Identify Soil Profile layers (Horizons A, B, C, and bedrock), historical terms (Urvara = fertile, Usara = sterile), and particle-size thresholds for sand, silt, clay, and loam.",
+        "Compare Alluvial (Khadar vs. Bhangar, Kankar, west-to-east sand decrease) and Black soils (Regur, swelling/shrinking self-ploughing).",
+        "Contrast Red/Yellow soils (iron diffusion, yellow when hydrated) with Laterite soils (high temp/rain leaching, bacterial humus removal, brick use).",
+        "Track mineral profiles across all 8 soils—especially rich vs. deficient nutrients (N, P, K, Ca, Fe, humus) and saline reclamation with gypsum.",
+        "Differentiate Soil Degradation (overall fertility decline) from Soil Erosion (Sheet erosion of topsoil vs. Gully erosion causing Chambal badlands)."
+      ],
+      "keywords": ""
+    },
+    {
+      "flowId": "indian-geography-oneshot",
+      "flowTitle": "Complete Indian Geography in 1 Shot (UPSC NCERT)",
+      "creator": "PW OnlyIAS English",
+      "badge": "📚 Study Mode",
+      "topicGroup": "Education & UPSC",
+      "step": 12,
+      "nodeId": "geo-12",
+      "category": "Disasters & DRR",
+      "timestamp": "07:05:34",
+      "title": "Natural Hazards & Disaster Management",
+      "short": "Disaster concepts, NCERT hazard classes, earthquakes, droughts, cyclones, landslides, floods, and DRR cycle phases.",
+      "keyPoints": [
+        "Define and distinguish Disaster, Hazard (Natural vs. Man-made), Vulnerability (Physical vs. Socio-economic), Capacity (before/during/after), and Risk.",
+        "Memorize NCERT's 6 Hazard Categories, noting exam traps: landslides in BOTH Geological and Water/Climatic; pest infection (Environmental) vs. pest attack (Biological).",
+        "Master Earthquake measurement via IMR (Intensity = Mercalli, Magnitude = Richter), Focus/Hypocenter vs. Epicenter, and India's 5 seismic risk zones.",
+        "Contrast the 4 NCERT Drought types (Meteorological, Agricultural, Hydrological, Ecological), Akal vs. Trinkal, and immediate vs. long-term drought measures.",
+        "Review Cyclone formation (>27°C water, Coriolis, low wind shear) and regional names, Landslide zones, Flood basins, and Mitigation vs. Preparedness in the DRR cycle."
+      ],
+      "keywords": ""
+    }
+  ]
+}

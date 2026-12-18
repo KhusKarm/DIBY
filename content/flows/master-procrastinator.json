@@ -1,0 +1,283 @@
+{
+  "id": "master-procrastinator",
+  "title": "Inside the Mind of a Master Procrastinator",
+  "creator": "Tim Urban • TED",
+  "badge": "TED",
+  "youtubeId": "arj7oStGLkU",
+  "youtubeUrl": "https://youtu.be/arj7oStGLkU?si=VzHGVC1m4VpJ89vv",
+  "duration": "14:03",
+  "accent": "#d97706",
+  "summary": "Wait But Why creator Tim Urban unpacks the brain of a procrastinator using three characters—the Rational Decision-Maker, the Instant Gratification Monkey, and the Panic Monster—and warns why long-term procrastination without deadlines is the real danger.",
+  "columns": [
+    {
+      "id": 0,
+      "label": "01 • The Pattern"
+    },
+    {
+      "id": 1,
+      "label": "02 • The Brain Characters"
+    },
+    {
+      "id": 2,
+      "label": "03 • Dark Playground & Panic"
+    },
+    {
+      "id": 3,
+      "label": "04 • The Real Danger"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "mp-01-college",
+      "col": 0,
+      "row": 0,
+      "color": "#d97706",
+      "icon": "🎓",
+      "timestamp": "00:00",
+      "startSec": 0,
+      "category": "01 • Intro",
+      "title": "The 90-Page Thesis in 72 Hours",
+      "short": "How Tim turned a year-long college thesis into a frantic 3-day all-nighter.",
+      "detail": "Tim Urban opens with his college experience: normal students spread a 90-page thesis across a year, while Tim planned to ramp up steadily—only to wait until 72 hours before the deadline and pull two straight all-nighters.",
+      "keyPoints": [
+        "Procrastinators know what they *should* do, yet still delay until crisis hits.",
+        "This pattern led him to write about procrastination on Wait But Why."
+      ],
+      "references": [
+        {
+          "title": "Watch Full TED Talk on YouTube",
+          "type": "Video",
+          "url": "https://youtu.be/arj7oStGLkU?si=VzHGVC1m4VpJ89vv"
+        },
+        {
+          "title": "Wait But Why — Why Procrastinators Procrastinate",
+          "type": "Article",
+          "url": "https://waitbutwhy.com/2013/10/why-procrastinators-procrastinate.html"
+        }
+      ],
+      "transcript": "So in college, I was a government major, which means I had to write a lot of papers. Now, when a normal student writes a paper, they might spread the work out a little like this. So, you know -- (Laughter) you get started maybe\n\na little slowly, but you get enough done in the first week that, with some heavier days later on, everything gets done, things stay civil. (Laughter) And I would want to do that like that. That would be the plan. I would have it all\n\nready to go, but then, actually, the paper would come along, and then I would kind of do this. (Laughter) And that would happen every single paper. But then came my 90-page senior thesis, a paper you're supposed to spend a year on. And I\n\nknew for a paper like that, my normal work flow was not an option. It was way too big a project. So I planned things out, and I decided I kind of had to go something like this. This is how the year would go.\n\nSo I'd start off light, and I'd bump it up in the middle months, and then at the end, I would kick it up into high gear just like a little staircase. How hard could it be to walk up the stairs? No big deal,\n\nright? But then, the funniest thing happened. Those first few months? They came and went, and I couldn't quite do stuff. So we had an awesome new revised plan. (Laughter) And then -- (Laughter) But then those middle months actually went by, and I didn't\n\nreally write words, and so we were here. And then two months turned into one month, which turned into two weeks. And one day I woke up with three days until the deadline, still not having written a word, and so I did the only\n\nthing I could: I wrote 90 pages over 72 hours, pulling not one but two all-nighters -- humans are not supposed to pull two all-nighters -- sprinted across campus, dove in slow motion, and got it in just at the deadline. I thought that was\n\nthe end of everything. But a week later I get a call, and it's the school. And they say, \"Is this Tim Urban?\" And I say, \"Yeah.\" And they say, \"We need to talk about your thesis.\" And I say, \"OK.\" And they say, \"It's\n\nthe best one we've ever seen.\" (Laughter) (Applause) That did not happen. (Laughter) It was a very, very bad thesis. (Laughter) I just wanted to enjoy that one moment when all of you thought, \"This guy is amazing!\" (Laughter) No, no, it was very, very\n\nbad. Anyway, today I'm a writer-blogger guy. I write the blog Wait But Why. And a couple of years ago, I decided to write about procrastination. My behavior has always perplexed the non-procrastinators around me, and I wanted to explain to the non-procrastinators of the\n\nworld what goes on in the heads of procrastinators, and why we are the way we are. Now, I had a hypothesis that the brains of procrastinators were actually different than the brains of other people. And to test this, I found an MRI lab\n\nthat actually let me scan both my brain and the brain of a proven non-procrastinator, so I could compare them. I actually brought them here to show you today. I want you to take a look carefully to see if you can notice a difference.\n\nI know that if you're not a trained brain expert,",
+      "studyNotes": [
+        {
+          "heading": "The 90-Page Thesis Collapse",
+          "bullets": [
+            "While normal students spread papers out evenly, Tim always crammed every assignment at the last minute.",
+            "For his year-long 90-page senior thesis, he mapped a neat staircase plan—yet wrote zero words until three days before it was due.",
+            "He pulled two consecutive all-nighters, wrote 90 pages in 72 hours, sprinted across campus to submit it, and admits it was 'very, very bad.'"
+          ],
+          "keyInsight": "Even carefully stepped plans fail a procrastinator when an assignment is distant, ending in chaotic last-minute survival mode."
+        },
+        {
+          "heading": "Investigating the Procrastinator Brain",
+          "bullets": [
+            "Now a writer for Wait But Why, Tim wrote about procrastination to explain his puzzling habits to non-procrastinators.",
+            "He hypothesized that procrastinators' brains actually operate differently from other people's brains.",
+            "He sets up a humorous 'MRI comparison' between his brain and a proven non-procrastinator's brain."
+          ],
+          "keyInsight": "Non-procrastinators are mystified by chronic delay because procrastinator brains follow a different internal decision system."
+        }
+      ]
+    },
+    {
+      "id": "mp-02-monkey",
+      "col": 1,
+      "row": 0,
+      "color": "#e11d48",
+      "icon": "🐒",
+      "timestamp": "03:38",
+      "startSec": 218,
+      "category": "02 • Brain Model",
+      "title": "The Instant Gratification Monkey",
+      "short": "Unlike the Rational Decision-Maker, the Monkey only cares about two things: Easy and Fun.",
+      "detail": "Inside a procrastinator's brain, the Rational Decision-Maker holds the wheel—until the Instant Gratification Monkey hijacks it. The Monkey has no memory of the past and no concept of the future; it drags you down Wikipedia, YouTube, and fridge-checking rabbit holes.",
+      "keyPoints": [
+        "Rational Decision-Maker thinks long-term; the Monkey lives purely in the present.",
+        "Hard, important work sits outside the Monkey's 'Easy & Fun' zone."
+      ],
+      "references": [
+        {
+          "title": "Present Bias in Behavioral Economics",
+          "type": "Concept",
+          "url": "https://en.wikipedia.org/wiki/Present_bias"
+        }
+      ],
+      "transcript": "It's not that obvious, but just take a look, OK? So here's the brain of a non-procrastinator. (Laughter) Now ... here's my brain. (Laughter) There is a difference. Both brains have a Rational Decision-Maker in them, but the procrastinator's brain also has an Instant Gratification\n\nMonkey. Now, what does this mean for the procrastinator? Well, it means everything's fine until this happens. So the Rational Decision-Maker will make the rational decision to do something productive, but the Monkey doesn't like that plan, so he actually takes the wheel, and he\n\nsays, \"Actually, let's read the entire Wikipedia page of the Nancy Kerrigan/ Tonya Harding scandal, because I just remembered that that happened. (Laughter) Then -- (Laughter) Then we're going to go over to the fridge, to see if there's anything new in there since 10\n\nminutes ago. After that, we're going to go on a YouTube spiral that starts with videos of Richard Feynman talking about magnets and ends much, much later with us watching interviews with Justin Bieber's mom. (Laughter) \"All of that's going to take a while, so\n\nwe're not going to really have room on the schedule for any work today. Sorry!\" (Sigh) Now, what is going on here? The Instant Gratification Monkey does not seem like a guy you want behind the wheel. He lives entirely in the present moment. He\n\nhas no memory of the past, no knowledge of the future, and he only cares about two things: easy and fun. Now, in the animal world, that works fine. If you're a dog and you spend your whole life doing nothing other than easy and\n\nfun things, you're a huge success! (Laughter) And to the Monkey, humans are just another animal species. You have to keep well-slept, well-fed and propagating into the next generation, which in tribal times might have worked OK. But, if you haven't noticed, now we're not\n\nin tribal times. We're in an advanced civilization, and the Monkey does not know what that is. Which is why we have another guy in our brain,",
+      "studyNotes": [
+        {
+          "heading": "Hijacked by the Instant Gratification Monkey",
+          "bullets": [
+            "Unlike a non-procrastinator brain containing just a Rational Decision-Maker, Tim's brain also houses an Instant Gratification Monkey.",
+            "When the Rational Decision-Maker chooses productive work, the Monkey grabs the wheel for distractions—Nancy Kerrigan/Tonya Harding Wikipedia pages, fridge checks, and YouTube spirals from Feynman to Justin Bieber's mom.",
+            "Those rabbit holes consume the entire day, leaving zero room for real work."
+          ],
+          "keyInsight": "Procrastination happens when the Instant Gratification Monkey wrestles control of the wheel away from rational intentions."
+        },
+        {
+          "heading": "Why the Monkey Fails Modern Life",
+          "bullets": [
+            "The Monkey lives purely in the present, with no memory of the past and no concept of the future.",
+            "It cares only about two things: easy and fun—which works great for dogs or tribal survival (sleep, food, reproduction).",
+            "In an advanced civilization requiring long-term effort, the Monkey is dangerously unqualified to steer."
+          ],
+          "keyInsight": "The Monkey optimizes for immediate comfort, a survival instinct poorly suited to long-horizon modern goals."
+        }
+      ]
+    },
+    {
+      "id": "mp-03-playground",
+      "col": 2,
+      "row": 0,
+      "color": "#7c3aed",
+      "icon": "🎡",
+      "timestamp": "05:46",
+      "startSec": 346,
+      "category": "03 • Emotional Cost",
+      "title": "The Dark Playground",
+      "short": "Leisure time when you *should* be working—filled with guilt, dread, and zero real joy.",
+      "detail": "When the Monkey takes you to play instead of working, you end up in the 'Dark Playground.' Even though you're watching videos or scrolling, the fun isn't earned, so the air is thick with anxiety and self-hatred.",
+      "keyPoints": [
+        "Procrastination doesn't even feel relaxing—it's stressful unearned leisure.",
+        "Finishing work first turns the exact same rest into guilt-free enjoyment."
+      ],
+      "references": [
+        {
+          "title": "Psychology of Procrastination",
+          "type": "Research",
+          "url": "https://en.wikipedia.org/wiki/Procrastination"
+        }
+      ],
+      "transcript": "The Rational Decision-Maker, who gives us the ability to do things no other animal can do. We can visualize the future. We can see the big picture. We can make long-term plans. And he wants to take all of that into account. And he wants\n\nto just have us do whatever makes sense to be doing right now. Now, sometimes it makes sense to be doing things that are easy and fun, like when you're having dinner or going to bed or enjoying well-earned leisure time. That's why there's an\n\noverlap. Sometimes they agree. But other times, it makes much more sense to be doing things that are harder and less pleasant, for the sake of the big picture. And that's when we have a conflict.",
+      "studyNotes": [
+        {
+          "heading": "What the Rational Decision-Maker Sees",
+          "bullets": [
+            "Humans also have a Rational Decision-Maker who can visualize the future, see the big picture, and make long-term plans.",
+            "This character wants us to do whatever makes the most sense right now.",
+            "When easy and fun makes sense—like eating dinner, sleeping, or enjoying well-earned rest—the Rational Decision-Maker and Monkey agree."
+          ],
+          "keyInsight": "Rational planning and immediate enjoyment aren't always enemies; they overlap smoothly during truly earned leisure."
+        },
+        {
+          "heading": "Where the Internal Conflict Starts",
+          "bullets": [
+            "Conflict erupts when big-picture goals demand tasks that are harder and less pleasant.",
+            "In those moments, what makes long-term sense sits completely outside the Monkey's easy-and-fun zone.",
+            "The brain becomes a tug-of-war between future-oriented sense and present-moment comfort."
+          ],
+          "keyInsight": "Procrastination conflict is born whenever meaningful progress requires stepping outside what feels easy and fun."
+        }
+      ]
+    },
+    {
+      "id": "mp-04-panic",
+      "col": 2,
+      "row": 1,
+      "color": "#dc2626",
+      "icon": "👹",
+      "timestamp": "06:26",
+      "startSec": 386,
+      "category": "04 • Deadline Rescue",
+      "title": "The Panic Monster",
+      "short": "The one creature the Monkey is terrified of—waking up only when a hard deadline looms.",
+      "detail": "Normally dormant, the Panic Monster explodes into action right before a deadline, public embarrassment, or career disaster. It's the only thing that scares the Monkey up a tree, letting the Rational Decision-Maker grab the wheel back.",
+      "keyPoints": [
+        "Deadlines create artificial urgency that temporarily defeats the Monkey.",
+        "Even for this TED talk, Tim's Panic Monster had to rescue him."
+      ],
+      "references": [
+        {
+          "title": "Parkinson's Law (Work Expands to Fill Time)",
+          "type": "Concept",
+          "url": "https://en.wikipedia.org/wiki/Parkinson%27s_law"
+        }
+      ],
+      "transcript": "And for the procrastinator, that conflict tends to end a certain way every time, leaving him spending a lot of time in this orange zone, an easy and fun place that's entirely out of the Makes Sense circle. I call it the Dark Playground. (Laughter)\n\nNow, the Dark Playground is a place that all of you procrastinators out there know very well. It's where leisure activities happen at times when leisure activities are not supposed to be happening. The fun you have in the Dark Playground isn't actually fun, because\n\nit's completely unearned, and the air is filled with guilt, dread, anxiety, self-hatred -- all of those good procrastinator feelings. And the question is, in this situation, with the Monkey behind the wheel, how does the procrastinator ever get himself over here to this blue\n\nzone, a less pleasant place, but where really important things happen? Well, turns out the procrastinator has a guardian angel, someone who's always looking down on him and watching over him in his darkest moments -- someone called the Panic Monster. (Laughter) Now, the Panic\n\nMonster is dormant most of the time, but he suddenly wakes up anytime a deadline gets too close or there's danger of public embarrassment, a career disaster or some other scary consequence. And importantly, he's the only thing the Monkey is terrified of. Now, he\n\nbecame very relevant in my life pretty recently, because the people of TED reached out to me about six months ago and invited me to do a TED Talk. (Laughter) Now, of course, I said yes. It's always been a dream of mine to have\n\ndone a TED Talk in the past. (Laughter) (Applause) But in the middle of all this excitement, the Rational Decision-Maker seemed to have something else on his mind. He was saying, \"Are we clear on what we just accepted? Do we get what's going to\n\nbe now happening one day in the future? We need to sit down and work on this right now.\" And the Monkey said, \"Totally agree, but let's just open Google Earth and zoom in to the bottom of India, like 200 feet above the ground,\n\nand scroll up for two and a half hours til we get to the top of the country, so we can get a better feel for India.\" (Laughter) So that's what we did that day. (Laughter) As six months turned into four and then two\n\nand then one, the people of TED decided to release the speakers. And I opened up the website, and there was my face staring right back at me. And guess who woke up? (Laughter) So the Panic Monster starts losing his mind, and a few\n\nseconds later, the whole system's in mayhem. (Laughter) And the Monkey -- remember, he's terrified of the Panic Monster -- boom, he's up the tree! And finally, finally, the Rational Decision-Maker can take the wheel and I can start working on the talk. Now, the\n\nPanic Monster explains all kinds of pretty insane procrastinator behavior, like how someone like me could spend two weeks unable to start the opening sentence of a paper, and then miraculously find the unbelievable work ethic to stay up all night and write eight pages.\n\nAnd this entire situation, with the three characters -- this is the procrastinator's system. It's not pretty, but in the end, it works.",
+      "studyNotes": [
+        {
+          "heading": "Trapped in the Dark Playground",
+          "bullets": [
+            "When the Monkey wins, you end up in the 'Dark Playground'—leisure happening when you know you shouldn't be slacking.",
+            "The fun there isn't truly fun because it is unearned, poisoned by guilt, dread, anxiety, and self-hatred.",
+            "To reach the unpleasant-but-important blue zone, the procrastinator needs outside rescue."
+          ],
+          "keyInsight": "Procrastination leisure feels miserable because unearned downtime fills the mind with guilt and anxiety."
+        },
+        {
+          "heading": "The Panic Monster Scares the Monkey",
+          "bullets": [
+            "The Panic Monster sleeps most of the time, waking only when a deadline, public embarrassment, or career disaster looms—and it's the only thing the Monkey fears.",
+            "Invited to give a TED Talk six months out, Tim instead spent 2.5 hours scrolling Google Earth up India until TED posted his face online a month before.",
+            "The Panic Monster erupted, chased the Monkey up a tree, and let the Rational Decision-Maker finish the talk—proving the messy system works when deadlines exist."
+          ],
+          "keyInsight": "Panic is the procrastinator's crude emergency brake, the sole force strong enough to scare off the Monkey before a deadline."
+        }
+      ]
+    },
+    {
+      "id": "mp-05-nodeadline",
+      "col": 3,
+      "row": 0,
+      "color": "#059669",
+      "icon": "📅",
+      "timestamp": "10:03",
+      "startSec": 603,
+      "category": "05 • Wake-Up Call",
+      "title": "No Deadlines & The 90-Year Life Calendar",
+      "short": "Health, relationships, and side projects have NO deadlines—so the Panic Monster never wakes up.",
+      "detail": "Tim delivers a sobering twist: the most dangerous procrastination happens on goals *without* deadlines (getting fit, building a business, calling loved ones). Because the Panic Monster stays asleep, years slip by quietly. He closes with a 90-year Life Calendar of weekly boxes.",
+      "keyPoints": [
+        "Create self-imposed deadlines and accountability for non-deadline life goals.",
+        "Look at your Life Calendar—we are all procrastinating on something vital."
+      ],
+      "references": [
+        {
+          "title": "Wait But Why — Your Life in Weeks",
+          "type": "Tool",
+          "url": "https://waitbutwhy.com/2014/05/life-weeks.html"
+        }
+      ],
+      "transcript": "This is what I decided to write about on the blog a couple of years ago. When I did, I was amazed by the response. Literally thousands of emails came in, from all different kinds of people from all over the world, doing all different\n\nkinds of things. These are people who were nurses, bankers, painters, engineers and lots and lots of PhD students. (Laughter) And they were all writing, saying the same thing: \"I have this problem too.\" But what struck me was the contrast between the light tone\n\nof the post and the heaviness of these emails. These people were writing with intense frustration about what procrastination had done to their lives, about what this Monkey had done to them. And I thought about this, and I said, well, if the procrastinator's system\n\nworks, then what's going on? Why are all of these people in such a dark place? Well, it turns out that there's two kinds of procrastination. Everything I've talked about today, the examples I've given, they all have deadlines. And when there's deadlines, the effects\n\nof procrastination are contained to the short term because the Panic Monster gets involved. But there's a second kind of procrastination that happens in situations when there is no deadline. So if you wanted a career where you're a self-starter -- something in the arts,\n\nsomething entrepreneurial -- there's no deadlines on those things at first, because nothing's happening, not until you've gone out and done the hard work to get momentum, get things going. There's also all kinds of important things outside of your career that don't involve any\n\ndeadlines, like seeing your family or exercising and taking care of your health, working on your relationship or getting out of a relationship that isn't working. Now if the procrastinator's only mechanism of doing these hard things is the Panic Monster, that's a problem, because\n\nin all of these non-deadline situations, the Panic Monster doesn't show up. He has nothing to wake up for, so the effects of procrastination, they're not contained; they just extend outward forever. And it's this long-term kind of procrastination that's much less visible and much\n\nless talked about than the funnier, short-term deadline-based kind. It's usually suffered quietly and privately. And it can be the source of a huge amount of long-term unhappiness, and regrets. And I thought, that's why those people are emailing, and that's why they're in such\n\na bad place. It's not that they're cramming for some project. It's that long-term procrastination has made them feel like a spectator, at times, in their own lives. The frustration is not that they couldn't achieve their dreams; it's that they weren't even able to\n\nstart chasing them. So I read these emails and I had a little bit of an epiphany -- that I don't think non-procrastinators exist. That's right -- I think all of you are procrastinators. Now, you might not all be a mess, like some of\n\nus, (Laughter) and some of you may have a healthy relationship with deadlines, but remember: the Monkey's sneakiest trick is when the deadlines aren't there. Now, I want to show you one last thing. I call this a Life Calendar. That's one box for every\n\nweek of a 90-year life. That's not that many boxes, especially since we've already used a bunch of those. So I think we need to all take a long, hard look at that calendar. We need to think about what we're really procrastinating on, because\n\neveryone is procrastinating on something in life. We need to stay aware of the Instant Gratification Monkey. That's a job for all of us. And because there's not that many boxes on there, it's a job that should probably start today. Well, maybe not today,\n\nbut ... (Laughter) You know. Sometime soon. Thank you. (Applause)",
+      "studyNotes": [
+        {
+          "heading": "The Silent Trap of No-Deadline Goals",
+          "bullets": [
+            "Thousands of heavy emails from nurses, engineers, painters, and PhD students revealed a darker second type of procrastination.",
+            "Without hard deadlines—in arts, entrepreneurship, fitness, health, family, or relationships—the Panic Monster never wakes up.",
+            "This uncontained, quiet procrastination turns people into spectators in their own lives, unable to even start chasing their dreams."
+          ],
+          "keyInsight": "Long-term procrastination without deadlines is far more destructive than cramming because the Panic Monster never intervenes."
+        },
+        {
+          "heading": "Everyone Procrastinates & The Life Calendar",
+          "bullets": [
+            "Reading those emails led Tim to an epiphany: non-procrastinators don't exist—everyone delays something important.",
+            "He displays a 90-year Life Calendar made of one box per week, noting how many boxes are already spent.",
+            "Watching out for the Monkey's no-deadline trick is urgent work that should start today—or 'sometime soon.'"
+          ],
+          "keyInsight": "Visualizing a 90-year life in weekly boxes exposes how little time exists to leave major life goals at the Monkey's mercy."
+        }
+      ]
+    }
+  ],
+  "edges": [
+    [
+      "mp-01-college",
+      "mp-02-monkey"
+    ],
+    [
+      "mp-02-monkey",
+      "mp-03-playground"
+    ],
+    [
+      "mp-02-monkey",
+      "mp-04-panic"
+    ],
+    [
+      "mp-03-playground",
+      "mp-05-nodeadline"
+    ],
+    [
+      "mp-04-panic",
+      "mp-05-nodeadline"
+    ]
+  ]
+}
