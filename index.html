@@ -114,8 +114,12 @@
     <!-- Curated Library Grid -->
     <section class="home-section" id="catalogSection">
       <div class="section-head">
-        <h2>Explore Knowledge Library</h2>
-        <div class="library-controls">
+        <h2 id="catalogTitle">Explore Knowledge Library</h2>
+        <div class="library-view-switcher" role="group" aria-label="Knowledge library view">
+          <button class="f-pill active" id="exploreLibraryBtn" type="button" aria-pressed="true">Explore</button>
+          <button class="f-pill" id="savedLibraryBtn" type="button" aria-pressed="false">Saved <span id="savedLibraryCount">0</span></button>
+        </div>
+        <div class="library-controls" id="libraryControls">
           <div class="filter-pills" id="homeFilterPills">
             <button class="f-pill active" data-filter="all">All</button>
             <button class="f-pill" data-filter="Health & Sleep">Health &amp; Sleep</button>
@@ -198,6 +202,7 @@
       </div>
       <div class="ribbon-actions">
         <span class="progress-text" id="revealProgress">Step 1 / 10</span>
+        <button class="hud-btn" id="saveFlowBtn" type="button" aria-pressed="false">☆ Save</button>
         <a class="ribbon-link" id="ribbonYtLink" href="#" target="_blank" rel="noopener noreferrer">
           Watch Video ↗
         </a>

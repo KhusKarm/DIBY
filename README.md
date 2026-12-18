@@ -8,6 +8,7 @@ DIBY turns long videos into step-by-step, timestamped knowledge maps. Search a q
 - Explore connected, timestamped flowchart nodes.
 - Open the matching video segment and transcript.
 - Browse the prebuilt library by topic and creator.
+- Save flowcharts to a personal library stored in this browser.
 - Switch between light, dark, and dull-view themes.
 - Share a link to a specific step.
 - Use the implementation playbook to turn ideas into actions.
@@ -56,3 +57,5 @@ python scripts/fetch_transcript.py content/flows/my-video.json
 The repository includes a GitHub Actions workflow at `.github/workflows/pages.yml` that deploys the site when changes are pushed to `main`.
 
 To enable deployment, open the repository's **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**, and push to `main` or run the workflow manually from the **Actions** tab.
+
+Saved flowcharts are stored in the browser's local storage and are not synced across devices.

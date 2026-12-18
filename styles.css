@@ -1262,6 +1262,27 @@ html, body {
   width: 100%;
 }
 
+.library-view-switcher {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.save-card-btn {
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+
+.save-card-btn:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
 .filter-pills {
   display: flex;
   flex-wrap: wrap;

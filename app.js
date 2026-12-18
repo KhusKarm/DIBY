@@ -10,6 +10,8 @@
   let homeFilter = "all";
   let creatorFilter = "all";
   let sortMode = "default";
+  let savedFlowIds = new Set();
+  let showingSavedLibrary = false;
 
   // Crisp 100% default scale
   let cam = { x: 48, y: 36, scale: 1 };
@@ -54,6 +56,12 @@
   const creatorFilterSelect = document.getElementById("creatorFilterSelect");
   const sortSelect = document.getElementById("sortSelect");
   const catalogGrid = document.getElementById("catalogGrid");
+  const catalogTitle = document.getElementById("catalogTitle");
+  const exploreLibraryBtn = document.getElementById("exploreLibraryBtn");
+  const savedLibraryBtn = document.getElementById("savedLibraryBtn");
+  const savedLibraryCount = document.getElementById("savedLibraryCount");
+  const libraryControls = document.getElementById("libraryControls");
+  const saveFlowBtn = document.getElementById("saveFlowBtn");
 
   // DOM: Flowchart View
   const ribbonBadge = document.getElementById("ribbonBadge");
@@ -177,6 +185,60 @@
     shareStepBtn.classList.remove("hidden");
     exportBtn.classList.remove("hidden");
     exportBtn.textContent = currentFlow?.mode === "education" ? "📚 Study Notes & Checklist" : "🚀 Implement";
+    updateSavedLibraryUI();
+  }
+
+  function loadSavedFlowIds() {
+    try {
+      const saved = JSON.parse(localStorage.getItem("diby_saved_flows") || "[]");
+      if (!Array.isArray(saved)) throw new TypeError("Saved flow list must be an array.");
+      return new Set(saved.filter((id) => typeof id === "string"));
+    } catch (err) {
+      console.error("Failed to load saved flowcharts.", err);
+      showToast("Your saved library couldn't be loaded.");
+      return new Set();
+    }
+  }
+
+  function updateSavedLibraryUI() {
+    const count = catalog.filter((item) => savedFlowIds.has(item.id)).length;
+    savedLibraryCount.textContent = String(count);
+    exploreLibraryBtn.classList.toggle("active", !showingSavedLibrary);
+    exploreLibraryBtn.setAttribute("aria-pressed", String(!showingSavedLibrary));
+    savedLibraryBtn.classList.toggle("active", showingSavedLibrary);
+    savedLibraryBtn.setAttribute("aria-pressed", String(showingSavedLibrary));
+    catalogTitle.textContent = showingSavedLibrary ? "Your Saved Library" : "Explore Knowledge Library";
+    libraryControls.classList.toggle("hidden", showingSavedLibrary);
+
+    const isSaved = currentFlow && savedFlowIds.has(currentFlow.id);
+    saveFlowBtn.textContent = isSaved ? "✓ Saved" : "☆ Save";
+    saveFlowBtn.setAttribute("aria-pressed", String(Boolean(isSaved)));
+    document.querySelectorAll(".save-card-btn").forEach((button) => {
+      const saved = savedFlowIds.has(button.dataset.flowId);
+      button.textContent = saved ? "✓ Saved" : "☆ Save";
+      button.setAttribute("aria-pressed", String(saved));
+    });
+  }
+
+  function toggleSavedFlow(flowId) {
+    const wasSaved = savedFlowIds.has(flowId);
+    if (wasSaved) savedFlowIds.delete(flowId);
+    else savedFlowIds.add(flowId);
+
+    try {
+      localStorage.setItem("diby_saved_flows", JSON.stringify([...savedFlowIds]));
+    } catch (err) {
+      if (wasSaved) savedFlowIds.add(flowId);
+      else savedFlowIds.delete(flowId);
+      console.error("Failed to update saved flowcharts.", err);
+      showToast("Could not update your saved library.");
+      updateSavedLibraryUI();
+      return;
+    }
+
+    updateSavedLibraryUI();
+    renderCatalogGrid();
+    showToast(wasSaved ? "Removed from your saved library." : "Added to your saved library.");
   }
 
   function syncUrl() {
@@ -195,6 +257,8 @@
       const payload = await res.json();
       catalog = (payload.flows || []).filter((item) => item.is_published !== false);
       searchSteps = payload.steps || [];
+      savedFlowIds = loadSavedFlowIds();
+      updateSavedLibraryUI();
 
       const heroKicker = document.getElementById("heroKicker");
       if (heroKicker) {
@@ -228,9 +292,14 @@
       <div class="cat-creator">${escapeHtml(item.creator)}</div>
       <div class="cat-card-foot">
         <span>${escapeHtml(item.topicGroup || "Knowledge Map")}</span>
+        <button class="save-card-btn" data-flow-id="${escapeHtml(item.id)}" type="button" aria-pressed="${savedFlowIds.has(item.id)}">${savedFlowIds.has(item.id) ? "✓ Saved" : "☆ Save"}</button>
         <span>Open →</span>
       </div>
     `;
+    card.querySelector(".save-card-btn").addEventListener("click", (event) => {
+      event.stopPropagation();
+      toggleSavedFlow(item.id);
+    });
     card.addEventListener("click", () => loadFlow(item.id, 0, false));
     return card;
   }
@@ -244,7 +313,9 @@
 
   function renderCatalogGrid() {
     catalogGrid.innerHTML = "";
-    let filtered = catalog.filter((item) => {
+    let filtered = showingSavedLibrary
+      ? catalog.filter((item) => savedFlowIds.has(item.id))
+      : catalog.filter((item) => {
       const matchesTopic = homeFilter === "all" || item.topicGroup === homeFilter;
       if (!matchesTopic) return false;
       if (creatorFilter === "all") return true;
@@ -259,7 +330,9 @@
     }
 
     if (filtered.length === 0) {
-      catalogGrid.innerHTML = `<div class="no-results">No flowcharts match this topic + creator combination.</div>`;
+      catalogGrid.innerHTML = showingSavedLibrary
+        ? `<div class="no-results">Your saved library is empty. Open a flowchart and select “Save” to add it here.</div>`
+        : `<div class="no-results">No flowcharts match this topic + creator combination.</div>`;
       return;
     }
     filtered.forEach((item) => catalogGrid.appendChild(createCatalogCard(item)));
@@ -406,6 +479,22 @@
   sortSelect.addEventListener("change", (e) => {
     sortMode = e.target.value;
     renderCatalogGrid();
+  });
+
+  exploreLibraryBtn.addEventListener("click", () => {
+    showingSavedLibrary = false;
+    updateSavedLibraryUI();
+    renderCatalogGrid();
+  });
+
+  savedLibraryBtn.addEventListener("click", () => {
+    showingSavedLibrary = true;
+    updateSavedLibraryUI();
+    renderCatalogGrid();
+  });
+
+  saveFlowBtn.addEventListener("click", () => {
+    if (currentFlow) toggleSavedFlow(currentFlow.id);
   });
 
   document.getElementById("dibyFooter").addEventListener("click", (e) => {
